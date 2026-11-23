@@ -1,4 +1,4 @@
-[← Terug naar hoofdpagina](../README.md)
+[← Terug naar hoofdpagina](../Main.md)
 
 # Overzicht van Design Requirements
 > ❌ niet voldaan || ⚠️ gedeeltelijk voldaan || ✅ voldaan ||

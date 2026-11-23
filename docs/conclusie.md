@@ -1,4 +1,4 @@
-[← Terug naar hoofdpagina](../README.md)
+[← Terug naar hoofdpagina](../Main.md)
 
 # Conclusie
 SEM1: tussentijdse conclusies

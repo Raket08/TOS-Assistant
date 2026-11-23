@@ -1,4 +1,4 @@
-[← Terug naar hoofdpagina](../README.md)
+[← Terug naar hoofdpagina](../Main.md)
 
 # Bill of materials
 - Welk materiaal heb je nodig voor de laatste versie van je prototype?

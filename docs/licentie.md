@@ -1,4 +1,4 @@
-[← Terug naar hoofdpagina](../README.md)
+[← Terug naar hoofdpagina](../Main.md)
 
 # Licentie
 > :warning: voeg jullie namen toe in de documenten hieronder en delete dan dit lijntje   
@@ -10,4 +10,4 @@ This repository contains both software and design materials created as part of a
   
 You are free to reuse and build upon this work, both commercially and non-commercially, as long as proper attribution is given to the original authors.
 
-  [← Bijlagen](bijlagen.md) · [Terug naar hoofdpagina →](../README.md) 
+  [← Bijlagen](bijlagen.md) · [Terug naar hoofdpagina →](../Main.md) 

@@ -1,4 +1,4 @@
-[← Terug naar hoofdpagina](../README.md)
+[← Terug naar hoofdpagina](../Main.md)
 
 # Noot inzake het gebruik van AI
 Licht in detail toe hoe je AI gebruikte in dit project, inclusief welke tools (gebruik links om naar de tools te verwijzen) en voor welke deelaspecten.
