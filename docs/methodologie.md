@@ -52,15 +52,15 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 🔍 Discovery Fase 1
 </h3>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Vooronderzoek</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Vooronderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Vooronderzoek</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Define the Problem</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Define_the_probleem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Define the Problem</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Literatuuronderzoek</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Literatuuronderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Literatuuronderzoek</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Taalkundige</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_taalkundige.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Taalkundige</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_recruiter.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter</a>
 
 <a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Benchmarkonderzoek</a>
 
