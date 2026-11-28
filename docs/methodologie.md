@@ -62,15 +62,15 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 
 <a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_recruiter.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Benchmarkonderzoek</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Benchmarkonderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Benchmarkonderzoek</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Stakeholderanalyse</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Stakeholderanalyse.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Stakeholderanalyse</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Persona's</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Persona's.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Persona's</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Ontwerpcriteria</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Ontwerpcriteria.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Ontwerpcriteria</a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">Interview AI Expert</a>
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_AI_Expert.md" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">Interview AI Expert</a>
 
 </div>
 
@@ -93,11 +93,11 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 📐 Definition Fase 1
 </h3>
 
-<a href="#" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Prototyping_Wave_1.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
 Prototyping Wave 1
 </a>
 
-<a href="#" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_Wervelijders.md" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
 Interview Wervelijders
 </a>
 
@@ -149,27 +149,27 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 🔍 Discovery Fase 2
 </h3>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Redefining_the_Problem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
 Redefining the Problem
 </a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Literatuuronderzoek2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
 Literatuuronderzoek
 </a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Benchmarkonderzoek2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
 Benchmarkonderzoek
 </a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Stakeholderanalyse2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
 Stakeholderanalyse
 </a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Personas2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
 Personas
 </a>
 
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Redefine_Ontwerpcriteria.md" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
 Redefine Ontwerpcriteria
 </a>
 
@@ -194,15 +194,15 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 📐 Definition Fase 2
 </h3>
 
-<a href="#" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Prototyping_Wave_2.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
 Prototyping Wave 2
 </a>
 
-<a href="#" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_Putsbureau.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
 Interview Putsbureau
 </a>
 
-<a href="#" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_Poetshulp.md" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
 Interview Poetshulp
 </a>
 
