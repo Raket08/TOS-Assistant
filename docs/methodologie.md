@@ -1,34 +1,6 @@
 ← Terug naar hoofdpagina](../Main.md)
 
-#### Discovery-fase 
-1. Vooronderzoek 
-2. Define the problem. 
-3. Literatuuronderzoek 
-4. Interview taalkundige
-5. Interview recruiter. 
-6. Benchmarkonderzoek 
-7. Stakeholderanalyse 
-8. Persona's
-9. Ontwerpcriteria 
-10. Interview AI expert. 
-#### Definition-fase
-1. Prototyping wave 1
-2. Interview wervelijders.  
 
-### Pivot. 
-#### Discovery-fase 
-1. Redefining the problem 
-2. Literatuuronderzoek 
-3. Benchmarkonderzoek 
-4. Stakeholderanalyse 
-5. Personas 
-6. Redefine Ontwerpcriteria. 
-#### Definition-fase
-1. Prototyping wave 2 
-2. Interview Putsbureau 
-3. Interview puts hulp. 
-... 
-#### Development-fase 1 
 
 <div style="max-width:1400px;margin:auto;font-family:Segoe UI,sans-serif;">
 
