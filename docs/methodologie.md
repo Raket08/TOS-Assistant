@@ -169,7 +169,7 @@ Prototyping Wave 2
 </a>
 
 <a href="Documenten_tablijn/Interview_Putsbureau.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
-Interview Putsbureau
+Interview Poetsbureau
 </a>
 
 <a href="Documenten_tablijn/Interview_Poetshulp.md" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
