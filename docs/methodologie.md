@@ -30,9 +30,9 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 
 <a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Literatuuronderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Literatuuronderzoek</a>
 
-<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_taalkundige.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Taalkundige</a>
 
-<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_recruiter.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter</a>
+
+<a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Interview_taalkundige.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter en Taalkundigen</a>
 
 <a href="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\docs\Documenten_tablijn\Benchmarkonderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Benchmarkonderzoek</a>
 
