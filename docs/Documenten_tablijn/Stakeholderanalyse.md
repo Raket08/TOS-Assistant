@@ -2,6 +2,6 @@ De stakeholderanalyse toont welke personen betrokken zijn bij het probleem en de
 
 
 <p align="center">
-  <img src="img\Stakeholder-analyse.png" width="100%">
+  <img src="../../img/Stakeholder-analyse.png" width="100%">
 </p>
 
