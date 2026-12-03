@@ -3,8 +3,9 @@
 ## Inleiding
 Dit document bevat de gestructureerde verwerking van het diepte-interview met Leen (teamleider binnen de thuiszorg). De volledige analyse en onderlinge verbanden uit dit gesprek zijn in eerste instantie visueel in kaart gebracht via onderstaande mindmap (spindiagram). Aansluitend volgt per hoofdonderdeel een beknopte samenvatting met de belangrijkste inzichten, knelpunten en ontwerpsuggesties die hieruit naar voren zijn gekomen.
 
-![Interviewanalyse Mindmap Leen](../assets/interviewanalyse_leen.png)
-*(Opmerking: pas het relatieve pad `../assets/interviewanalyse_leen.png` eventueel aan naar de exacte mapnaam en bestandsnaam binnen jouw GitHub-repository).*
+<p align="center">
+  <img src="../../img/Interview analyse mindmap.png" width="100%">
+</p>
 
 ---
 
