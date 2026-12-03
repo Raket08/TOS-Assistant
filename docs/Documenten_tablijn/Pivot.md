@@ -2,7 +2,7 @@
 
 ## 1. Aanleiding en Onderbouwing van de Pivot
 
-In de beginfase van dit ontwerpproces werd de aanname gemaakt dat een taalbarrière op de bouwwerf een kritiek knelpunt vormt, met name op het vlak van efficiëntie en veiligheid. Om deze hypothese in de praktijk te toetsen, zijn er vier diepte-interviews afgenomen bij actoren uit de bouwsector (o.a. op de werven van Ever, Damast, bij Fluvius en een leverancier; zie *Conclusiedocument Interviews*). 
+In de beginfase van dit ontwerpproces werd de aanname gemaakt dat een taalbarrière op de bouwwerf een kritiek knelpunt vormt, met name op het vlak van efficiëntie en veiligheid. Om deze hypothese in de praktijk te toetsen, zijn er vier diepte-interviews afgenomen bij actoren uit de bouwsector (o.a. op de werven van Ever, Damast, bij Fluvius en een leverancier; zie [[Interview_Wervelijders]]). 
 
 Uit de analyse van deze gesprekken bleek echter dat de oorspronkelijke probleemstelling voornamelijk op ongefundeerde aannames berustte. De pivot wordt onderbouwd door drie doorslaggevende inzichten uit het veldonderzoek:
 
