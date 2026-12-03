@@ -38,7 +38,7 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 
 <a href="Documenten_tablijn/Persona's.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Persona's</a>
 
-<a href="Documenten_tablijn/Ontwerpcriteria.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Ontwerpcriteria</a>
+<a href="design_requirements.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Design requirements</a>
 
 <a href="Documenten_tablijn/Interview_AI_Expert.md" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">Interview AI Expert</a>
 
@@ -139,9 +139,6 @@ Stakeholderanalyse
 Personas
 </a>
 
-<a href="Documenten_tablijn/Redefine_Ontwerpcriteria.md" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
-Redefine Ontwerpcriteria
-</a>
 
 </div>
 
