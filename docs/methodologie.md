@@ -205,7 +205,6 @@ Nog te bepalen
 <a href="#" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
 ➕ Nieuwe stap toevoegen
 </a>
-
 </div>
 
 </div>
