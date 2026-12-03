@@ -165,7 +165,7 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 Prototyping Wave 2
 </a>
 
-<a href="Documenten_tablijn/Interview_Putsbureau.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
+<a href="Documenten_tablijn/Interview_Poetsbureau.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
 Interview Poetsbureau
 </a>
 
