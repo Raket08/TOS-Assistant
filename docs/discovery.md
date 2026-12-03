@@ -182,21 +182,6 @@ Het programma van eisen en wensen is opgesteld op basis van de inzichten uit het
 [[Progr]]
 
 ___
-## 1.7 Stakeholder analyse 
-De stakeholderanalyse toont welke personen betrokken zijn bij het probleem en de oplossing. De belangrijkste gebruikers zijn anderstalige werknemers, maar uit het onderzoek blijkt dat werkgevers een belangrijke rol spelen als beslisser en mogelijke klant. Daarnaast hebben ook werfleiders, collega's en opleiders invloed op het gebruik en het succes van het product.
-<p align="left">
-  <img src="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\img\Stakeholder-analyse.png" width="100%">
-</p>
-
-## 1.8 persona's 
-De persona's zijn opgesteld op basis van de onderzoeksresultaten en vertegenwoordigen de belangrijkste gebruikersgroepen. Ze helpen om ontwerpkeuzes af te stemmen op de behoeften van zowel werknemers als werkgevers. Tijdens het verdere project worden de persona's gebruikt als leidraad om het concept gebruiksvriendelijk, relevant en praktijkgericht te houden.
-
-<p align="left">
-  <img src="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\img\jorden.png" width="100%">
-</p>
-<p align="left">
-  <img src="C:\Users\dobbe\OneDrive\Bureaublad\Cursusen\Project gebruiksgericht ontwerpen\Vakjargon\TOS-Assistant\img\Jan_peeters.png" width="100%">
-</p>
 
 # Conclusies & Implicaties
 
