@@ -120,7 +120,7 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 </h3>
 
 <a href="Documenten_tablijn/Redefining_the_Problem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Redefining the Problem
+Redefining the Problem (doorlinken naar einde pivot)
 </a>
 
 <a href="Documenten_tablijn/Literatuuronderzoek2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
