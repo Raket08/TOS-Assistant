@@ -1,10 +1,16 @@
 [← Terug naar hoofdpagina](../Main.md)
 
-# 1 Discovery
+# Discovery
 
-## 1.1 Doelstellingen
+> Dit hoofdstuk beschrijft het onderzoek tot nu toe: **Discovery fase 1** (oorspronkelijke richting: anderstalige bouwvakkers en vakjargon), **de pivot** en de huidige stand van **Discovery fase 2** (nieuwe richting: huishoudhulp). Informatie uit fase 1 komt van vóór de pivot en is daarom ook voorlopig en deels achterhaald.
 
-Tijdens de discoveryfase werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector. Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch is dan het begrijpen van bouwspecifieke vaktermen.
+---
+
+## Deel 1 – Discovery fase 1 (voor de pivot)
+
+### 1.1 Doelstellingen
+
+Tijdens Discovery fase 1 werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector. Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch lijkt dan het begrijpen van bouwspecifieke vaktermen ([Vooronderzoek](./Documenten_tablijn/Vooronderzoek.md), [Define the Problem](./Documenten_tablijn/Define_the_probleem.md)).
 
 Daarom werd volgende onderzoeksvraag opgesteld:
 
@@ -24,7 +30,7 @@ Om deze onderzoeksvraag te beantwoorden werden volgende deelvragen opgesteld:
 10. Welke functies hebben de grootste meerwaarde voor de doelgroep?
 11. Hoe kan een oplossing praktisch gebruikt worden op een werf?
 
-### 1.1.1 key facts 
+#### 1.1.1 Key facts (oorspronkelijke probleemstelling)
 
 | Who      | Anderstalige en nieuwe omgeschoolde personen                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -32,28 +38,17 @@ Om deze onderzoeksvraag te beantwoorden werden volgende deelvragen opgesteld:
 | Where    | Op de werkvloer in productie, engineering, logistiek, zorgtechnologie, bouw, etc.<br><br>Tijdens communicatie met collega’s, handleidingen, vergaderingen, veiligheidsinstructies, technische fiches en machines.                                                                                                                                                                                                                                                                                                                                                                 |
 | When     | Vooral bij de start van een opleiding of job (onboarding).<br><br>Telkens wanneer iemand nieuwe termen moet leren voor een project, machine of opdracht.<br><br>Tijdens praktijksituaties waar tijdsdruk en veiligheid een rol spelen.                                                                                                                                                                                                                                                                                                                                            |
 | Why      | Didactisch probleem: vakjargon wordt vaak passief aangeboden, terwijl het actief en contextueel aangeleerd moet worden.                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| How many | [In technische opleidingen bestaat 20–40%](https://www.cbs.nl/nl-nl/longread/statistische-trends/2024/technische-vakken-in-het-voortgezet-onderwijs-verschillen-tussen-jongens-en-meisjes-naar-opleiding-ouders/3-resultaten?utm_source=copilot.com) van de vakinhoud uit jargon of termen die niet in het dagelijks taalgebruik voorkomen (schatting op basis van didactische literatuur).<br><br>Werkgevers rapporteren dat onboarding vertraagt wanneer nieuwkomers jargon niet snel oppikken.<br><br>Docenten besteden veel tijd aan herhaling en verduidelijking van termen. |
+| How many | [In technische opleidingen bestaat 20–40%](https://www.cbs.nl/nl-nl/longread/statistische-trends/2024/technische-vakken-in-het-voortgezet-onderwijs-verschillen-tussen-jongens-en-meisjes-naar-opleiding-ouders/3-resultaten) van de vakinhoud uit jargon of termen die niet in het dagelijks taalgebruik voorkomen (schatting op basis van didactische literatuur).<br><br>Werkgevers zouden rapporteren dat onboarding vertraagt wanneer nieuwkomers jargon niet snel oppikken (aanname uit het vooronderzoek, bron nog toe te voegen).<br><br>Docenten zouden veel tijd besteden aan herhaling en verduidelijking van termen (aanname, bron nog toe te voegen). |
 
 ---
 
-## 1.2 Literatuuronderzoek
+### 1.2 Literatuuronderzoek
 
-### Samenvatting van de bevindingen
+**Doel.** Nagaan hoe werknemers op de werkvloer nieuwe (vak)taal leren en welke technologie daarbij past.
 
-Uit de literatuur blijkt dat werknemers het meeste leren tijdens het uitvoeren van hun werk. Gemiddeld wordt **24% van de werktijd besteed aan leerzame activiteiten**, waarvan **85% informeel leren** is. Dit betekent dat werknemers vooral leren door ervaring op te doen, collega's te helpen en dagelijkse taken uit te voeren.
+**Aanpak.** Literatuurstudie op basis van twee bronnen (N=2): een ROA-beleidsrapport (De Grip et al., 2018) en een studie over blended taalleren op het werk (Schiepers & Van Nuffel, 2017). Zie [Literatuuronderzoek](./Documenten_tablijn/Literatuuronderzoek.md).
 
-Daarnaast toont onderzoek aan dat **83% van de werknemers een smartphone gebruikt** en dat **91% bekende apps als gemakkelijk ervaart**. Hierdoor biedt een eenvoudige digitale en fysieke oplossing veel mogelijkheden voor het aanleren van vaktaal op de werkvloer.
-
-Voor Project Vakjargon betekent dit dat vaktermen het best geleerd worden wanneer ze:
-- gekoppeld zijn aan echte werkzaamheden;
-- ondersteund worden met afbeeldingen en audio;
-- in kleine stapjes worden aangeboden;
-- direct toepasbaar zijn op de werkvloer;
-- eenvoudig toegankelijk zijn via een smartphone.
-
-> **Lees het volledige literatuuronderzoek:** [[Literatuuronderzoek - Taal leren op de werkvloer]]
-
-### Belangrijkste cijfers
+**Resultaten.** Werknemers leren het meest tijdens het werk: gemiddeld wordt **24% van de werktijd besteed aan leeractiviteiten**, waarvan **85% informeel leren** is. Daarnaast gebruikt **83% een smartphone** en vindt **91% bekende apps gemakkelijk** te gebruiken.
 
 | Onderwerp                     | Resultaat |
 | ----------------------------- | --------- |
@@ -67,71 +62,64 @@ Voor Project Vakjargon betekent dit dat vaktermen het best geleerd worden wannee
 | Cursusdeelname laagopgeleiden | 39%       |
 | Cursusdeelname hoogopgeleiden | 63%       |
 
+**Inzichten.** Vaktermen worden volgens de literatuur het best geleerd wanneer ze gekoppeld zijn aan echte werkzaamheden, ondersteund worden met afbeeldingen en audio, in kleine stappen worden aangeboden, direct toepasbaar zijn en eenvoudig toegankelijk zijn.
+
+**Gevolgen voor het vervolg.** Deze principes werden vertaald naar ontwerpprincipes en design requirements. De literatuur gaat over werknemers in het algemeen, niet specifiek over de bouw of de huishoudhulp. Voor de nieuwe context is nieuw literatuuronderzoek nodig (zie deel 3).
 
 ---
-## 1.3 Interview's (N=3)
 
-# Samenvatting van de interviews
+### 1.3 Interviews (N=3)
 
-Uit de drie interviews blijkt dat taal nog steeds een van de grootste drempels vormt voor anderstalige werknemers. Hoewel veel werknemers de nodige technische vaardigheden bezitten, ondervinden zij vaak problemen met het begrijpen van vakjargon, werkinstructies en veiligheidsinformatie. Dit zorgt niet alleen voor misverstanden op de werkvloer, maar kan ook leiden tot fouten, vertragingen en veiligheidsrisico's.
+**Doel.** Inzicht krijgen in hoe anderstaligen een taal leren, welke problemen zij op de werkvloer ervaren en hoe ze een eerste concept beoordelen.
 
-Een terugkerend thema in alle gesprekken is dat taal het best wordt geleerd in een realistische context. Werknemers onthouden woorden sneller wanneer deze gekoppeld worden aan beelden, audio en praktijksituaties. Klassieke woordenlijsten of theoretische oefeningen zijn volgens de geïnterviewden minder effectief omdat ze te weinig aansluiten bij de dagelijkse werksituatie. Herhaling en het regelmatig toepassen van nieuwe termen blijven essentieel om woorden echt te onthouden.
+**Aanpak.** Drie semigestructureerde gesprekken, verwerkt tot samenvattingen (transcriptie verwerkt met AI):
 
-Daarnaast kwam naar voren dat elk bedrijf en elke sector met eigen terminologie werkt. Een oplossing rond vakjargon moet daarom flexibel genoeg zijn om bedrijfsspecifieke woorden en situaties te ondersteunen. Vooral in sectoren zoals bouw, logistiek en productie is correcte communicatie belangrijk omdat taal er rechtstreeks verbonden is met veiligheid en efficiëntie.
+| Geïnterviewde | Datum | Volledig verslag |
+|:---|:---|:---|
+| Recruiter (anoniem) | 10/10/2026 | [Interview Recruiter](./Documenten_tablijn/Interview%20Recruiter.md) |
+| Taalbegeleider anderstalige nieuwkomers, lager onderwijs | 11/10/2026 | [Interview taalkundige lagere school](./Documenten_tablijn/Interview%20taalkundige%20lagere%20school.md) |
+| Taalcoach stad Oostende / OCMW, voormalig taalcoach volwassenenonderwijs (anoniem) | 28/10/2026 | [Interview OCMW-medewerker en taalcoach](./Documenten_tablijn/Interview%20OCMW%20medewerker%20en%20voormalige%20taalcoach%20voor%20volwassenen%20onderwijs.md) |
 
-De geïnterviewden zien ook mogelijkheden voor artificiële intelligentie. AI kan ondersteuning bieden bij vertalingen, uitspraak, het uitleggen van moeilijke termen en het simuleren van gesprekken. Daarbij werd wel benadrukt dat technologie een hulpmiddel moet blijven en niet de menselijke communicatie mag vervangen. Werknemers moeten gestimuleerd worden om actief Nederlands te blijven gebruiken.
+Samenvatting van de drie interviews: [Interview_taalkundige](./Documenten_tablijn/Interview_taalkundige.md).
 
-Een belangrijk aandachtspunt is motivatie. Uit de interviews blijkt bestaande apps voor leren voor het werk verloop van tijd weinig gebruikt worden. Werknemers hebben vaak weinig tijd of energie om buiten hun werk extra te oefenen. Hierdoor is het belangrijk dat een oplossing eenvoudig toegankelijk is en zoveel mogelijk aansluit bij de dagelijkse werkcontext. Maar er moet ook niet over het hoofd gezien worden dat het niet mag afleiden van het werk en makkelijk te gebruiken moet zijn. Als er te veel frictie is, gaat het sowieso niet gebruikt worden. 
+**Resultaten.** Taal werd door de geïnterviewden gezien als een van de grootste drempels voor anderstalige werknemers, vooral voor vakjargon, werkinstructies en veiligheidsinformatie. Taal wordt het best geleerd in een realistische context, met beeld, audio en veel herhaling. Elk bedrijf gebruikt eigen terminologie. AI kan helpen bij vertalen, uitspraak, uitleg en oefengesprekken, maar mag menselijke communicatie niet vervangen. Motivatie werd als grootste uitdaging genoemd: bestaande leerapps worden na verloop van tijd weinig gebruikt en werknemers willen hun pauzes niet gebruiken om te leren. Het product mag ook niet afleiden van het werk.
 
+**Belangrijkste inzichten per interview**
 
-> **Lees het volledige interviewonderzoek (transcriptie verwerkt met AI):** [[Interview taalkundige school]] en [[Notities na het gesprek Recruiter (zelfstandige)]] en [[Interview samenvatting volwassenen onderwijs en gemeentelijke taalcoach]]
-
-> [[interview protocol]]
-## Belangrijkste inzichten
-
-### Uit het interview met de taalbegeleider
+*Taalbegeleider (lager onderwijs)*
 - Veiligheid en vertrouwen zijn de basis van leren.
-- Beeld komt vóór tekst.
-- Woord + afbeelding + audio werkt het best.
-- Context is belangrijker dan losse woorden.
-- Veel herhaling is noodzakelijk.
-- Gebruik correct en eenvoudig Nederlands.
-- Realistische foto's werken beter dan pictogrammen.
+- Beeld komt vóór tekst; woord, afbeelding en audio samen werken het best.
+- Context is belangrijker dan losse woorden en veel herhaling is noodzakelijk.
+- Gebruik correct en eenvoudig Nederlands en realistische foto's (die werken beter dan pictogrammen).
 - AI mag ondersteunen, maar niet alle communicatie vervangen.
 - Personalisatie is belangrijk omdat iedereen op een ander tempo leert.
 
-### Uit het interview met de recruiter
+*Recruiter*
 - Taal is vaak een reden waarom kandidaten worden afgewezen.
-- Veiligheidsinstructies moeten begrijpelijk zijn.
-- Onboarding verloopt moeilijker door taalbarrières.
+- Veiligheidsinstructies moeten begrijpelijk zijn en onboarding verloopt moeilijker door taalbarrières.
 - Mondelinge communicatie is vaak belangrijker dan geschreven communicatie.
-- Een snelle vertaalfunctie kan veel problemen oplossen.
-- Bedrijfsspecifieke vaktermen zijn belangrijk.
-- Voortgang van werknemers opvolgen is waardevol.
+- Een snelle vertaalfunctie werd positief onthaald; bedrijfsspecifieke vaktermen en opvolging van voortgang zijn waardevol.
 - De tool moet eenvoudig, snel en robuust zijn.
 
-### Uit het interview met de taalcoach (Volwassenenonderwijs)
-- Vakjargon is vaak moeilijker dan basis-Nederlands op de werkvloer.
+*Taalcoach (volwassenenonderwijs)*
+- Vakjargon is op de werkvloer vaak moeilijker dan basis-Nederlands.
 - Werknemers leren beter door communicatie dan door woordenlijsten.
 - Visuele ondersteuning (foto's en pictogrammen) werkt zeer goed.
-- Een fysieke wearable kan toegankelijker zijn dan een app.
+- Een fysieke wearable kan toegankelijker zijn dan een app voor mensen met beperkte digitale vaardigheden.
 - Vakjargon verschilt per bedrijf, dus maatwerk is nodig.
-- AI-gesprekken kunnen helpen bij het oefenen van werkgerelateerd Nederlands.
-- Motivatie is de grootste uitdaging voor langdurig gebruik.
-- Leren moet in het werk geïntegreerd zijn en mag niet storen tijdens het werken.
+- Motivatie is de grootste uitdaging; leren moet in het werk geïntegreerd zijn en mag niet storen.
 
-
----
-
-## 1.4 Benchmarkonderzoek
-
-# Productonderzoek Concurrenten 
-
-## Inleiding
-
-Voor dit onderzoek zijn verschillende bestaande producten onderzocht die zich richten op taalondersteuning, leren op de werkvloer, AI-coaching en vertaling. Het doel is om te bekijken welke functies deze producten aanbieden en om inspiratie op te doen voor het project.
+**Gevolgen voor het vervolg.** De interviews vormden de basis voor de eerste design requirements. Kanttekening: de geïnterviewden zijn experts rond taal en werving, geen bouwvakkers of werfleiders. Dat werd pas in het veldonderzoek (zie deel 2) getoetst.
 
 ---
+
+### 1.4 Benchmarkonderzoek
+
+**Doel.** Nagaan welke bestaande producten taalondersteuning, leren op de werkvloer, AI-coaching of vertaling aanbieden en welke ruimte er overblijft.
+
+**Aanpak.** Acht producten werden beoordeeld op zes criteria (AI-integratie, hardware, taal leren, leermethode, ondersteuning, vertalen en communicatie), samen 10 punten. Zie [Benchmarkonderzoek](./Documenten_tablijn/Benchmarkonderzoek.md) voor de volledige criteria, scores en bronnen.
+
+**Resultaten.**
 
 | **Focus** | **Product · score** | **Sterk in** | **Belangrijkste beperking voor dit project** |
 |---|---|---|---|
@@ -144,119 +132,116 @@ Voor dit onderzoek zijn verschillende bestaande producten onderzocht die zich ri
 | Vertaaltoestellen | **Vasco Translator V4 · 6,5/10** | Spraak-, tekst- en fotovertaling | Geen oefeningen of AI-coaching |
 | Vertaaltoestellen | **Timekettle W4 · 6,4/10** | Handsfree gespreksvertaling via oordoppen | Geen actieve training in bedrijfstaal |
 
+> ⚠️ **Let op:** bij een controle van de volledige benchmark komen de totaalscores van Axonify, Poka en Pocketalk niet overeen met de som van hun deelscores. Zie de opmerking in het [volledige benchmarkdocument](./Documenten_tablijn/Benchmarkonderzoek.md). De scores moeten nog nagekeken worden.
+
+**Inzichten.** Producten richten zich meestal op één gebied: taaltraining, werkvloerleren, AI-coaching of vertalen. Geen van de onderzochte producten combineert vakjargon leren, een AI-coach, een vertaalfunctie, een fysiek draagbaar toestel, oefeningen op de werkvloer en bedrijfsspecifieke woordenlijsten.
+
+**Gevolgen voor het vervolg.** Deze benchmark was gericht op het concept voor vakjargon in de bouw. Voor de huishoudhulp moet het benchmarkonderzoek opnieuw gebeuren (zie deel 3).
 
 ---
 
-# Conclusie
+### 1.5 Stakeholderanalyse en persona's
 
-Uit het onderzoek blijkt dat bestaande producten zich meestal richten op één van de volgende gebieden:
-
-- Taaltraining
-- Werkvloerleren
-- AI-coaching
-- Vertalen
-
-Geen van de onderzochte producten combineert alle onderdelen dat ik wil bereiken:
-
-- Vakjargon leren
-- AI-coach
-- Vertaalfunctie
-- Fysiek draagbaar toestel
-- Oefeningen op de werkvloer
-- Bedrijfsspecifieke woordenlijsten
- 
-Het uitgebreide onderzoek samen met de beoordelingscriteria voor elk product is hier terug te vinden: [[Benchmarkonderzoek]].
+Een stakeholderanalyse en twee persona's (een bouwvakker en een zaakvoerder van een bouwbedrijf) werden opgesteld voor de bouwcontext. Ze zijn nog niet herzien voor de nieuwe richting. Zie [Stakeholderanalyse](./Documenten_tablijn/Stakeholderanalyse.md) en [Persona's](./Documenten_tablijn/Persona's.md).
 
 ---
 
-## 1.5 AI Onderzoek
+### 1.6 AI-onderzoek
 
-Deze fase moet nog uitgevoerd worden: de discoveryfase. Op dit moment is er nog geen interview uitgevoerd met een AI-expert. Er wordt eerst gefocust op het fysieke product, voordat de software wordt gemaakt. Er zijn veel mogelijkheden met AI, hierdoor moet er wel nog wat onderzoek gedaan worden naar hoe wij de mogelijkheden gaan gebruiken.
-
-- [[AI Onderzoek]]
+Er werd een interview afgenomen met een AI- en taaltechnologie-expert (UGent, N=1). Volgens dit interview zijn AI-systemen vandaag vloeiend in gesproken taal en kunnen kleinere modellen volstaan, al moeten die waarschijnlijk met de juiste vakterminologie bijgetraind worden. Kleine modellen hallucineren meer, zeker als er maar één model zonder controle werkt. Lokale AI is volgens de expert sterk genoeg voor taalondersteuning. De projectspecifieke vragen (belangrijkste functie en advies) werden nog niet beantwoord. Zie [Interview AI-expert](./Documenten_tablijn/Interview_AI_Expert.md). Er wordt eerst gefocust op het fysieke product en de gebruikersnoden voordat de software wordt uitgewerkt. Hoe AI precies zal ingezet worden, wordt verder onderzocht.
 
 ---
-## 1.6 Programma van eisen en wensen 
 
-Het programma van eisen en wensen is opgesteld op basis van de inzichten uit het literatuuronderzoek, de interviews en het benchmarkonderzoek. Het dient als richtlijn voor het ontwerp en zorgt ervoor dat de oplossing aansluit bij de noden van anderstalige werknemers op de bouwplaats. De focus ligt op gebruiksgemak, veiligheid en het leren van vakjargon in een realistische werkomgeving.
-[[Progr]]
+### 1.7 Eerste programma van eisen en wensen
 
-___
+Het eerste programma van eisen en wensen werd opgesteld op basis van het literatuuronderzoek, de interviews en het benchmarkonderzoek, voor de bouwcontext. Het wordt na de pivot herzien. Zie [Design Requirements](./design_requirements.md)
 
-# Conclusies & Implicaties
+---
 
-Tijdens de discoveryfase werd onderzocht welke problemen anderstalige werknemers ervaren bij het leren en toepassen van vakjargon op de werkvloer. Via literatuuronderzoek, interviews en benchmarkonderzoek werd duidelijk dat taalproblemen niet alleen invloed hebben op communicatie, maar ook op veiligheid, onboarding en integratie binnen bedrijven.
+### 1.8 Conclusies en implicaties van Discovery fase 1 (voorlopig)
 
-Uit het onderzoek kwamen enkele duidelijke patronen naar voren:
+Op basis van literatuuronderzoek, interviews en benchmark kwamen volgende patronen naar voren:
 
-- Vakjargon vormt een grotere uitdaging dan basis-Nederlands.
+- Vakjargon lijkt een grotere uitdaging dan basis-Nederlands.
 - Contextueel leren werkt beter dan klassieke woordenlijsten.
-- Visuele ondersteuning met foto's, afbeeldingen en audio verhoogt het begrip.
-- Herhaling en praktijktoepassing zijn essentieel om nieuwe termen te onthouden.
-- Communicatievaardigheden zijn belangrijker dan het uit het hoofd leren van woorden.
-- Bedrijfsspecifieke vaktermen vereisen een flexibele en aanpasbare oplossing.
+- Foto's, audio en praktijkvoorbeelden verhogen het begrip.
+- Herhaling en praktijktoepassing zijn essentieel.
+- Bedrijfsspecifieke vaktermen vragen een flexibele oplossing.
 - AI biedt kansen voor vertaling, uitleg, uitspraakondersteuning en oefengesprekken.
-- Motivatie blijkt de grootste uitdaging voor langdurig gebruik van leeroplossingen.
-- Leren moet zoveel mogelijk geïntegreerd worden in het dagelijkse werkproces.
-- Bestaande oplossingen combineren niet alle gewenste functies in één product.
+- Motivatie is de grootste uitdaging voor langdurig gebruik.
+- Leren moet zoveel mogelijk in het werkproces geïntegreerd zijn.
+- Bestaande oplossingen combineren niet alle gewenste functies.
 
-## Verfijnde onderzoeksvraag
+**Ontwerpimplicaties** (voorlopig, voor de bouwcontext):
+
+1. Bouwspecifiek en bedrijfsspecifiek vakjargon ondersteunen.
+2. Sterk inzetten op foto's, audio en visuele context.
+3. Vertaling combineren met uitleg en praktijkvoorbeelden.
+4. Actieve taalinteractie stimuleren via AI.
+5. Eenvoudig en snel bruikbaar zijn op de werkvloer zonder af te leiden.
+6. Leren integreren in bestaande werkprocessen en onboarding en veiligheidscommunicatie ondersteunen.
+7. Voldoende motivatie creëren voor langdurig gebruik.
+8. Toegankelijk zijn voor gebruikers met beperkte digitale vaardigheden.
+
+**Verfijnde onderzoeksvraag (voor de pivot):**
 
 > Hoe kunnen we anderstalige bouwvakarbeiders ondersteunen bij het leren en toepassen van bouwgerelateerd vakjargon zodat communicatie, veiligheid en integratie op de werkvloer verbeteren?
 
-## Ontwerpimplicaties
-
-Uit de onderzoeksfase werden de volgende ontwerpimplicaties afgeleid:
-
-1. Het product moet bouwspecifiek en bedrijfsspecifiek vakjargon ondersteunen.
-2. Het product moet sterk inzetten op foto's, audio en visuele context.
-3. Het product moet vertaling combineren met uitleg en praktijkvoorbeelden.
-4. Het product moet actieve taalinteractie stimuleren via AI.
-5. Het product moet eenvoudig en snel bruikbaar zijn op de werkvloer.
-6. Het product mag werknemers niet afleiden tijdens hun werkzaamheden.
-7. Het product moet leren integreren in bestaande werkprocessen.
-8. Het product moet onboarding en veiligheidscommunicatie ondersteunen.
-9. Het product moet voldoende motivatie creëren voor langdurig gebruik.
-10. Het product moet toegankelijk zijn voor gebruikers met beperkte digitale vaardigheden.
-
-## Eindconclusie
-
-De onderzoeksfase toont aan dat er een duidelijke nood bestaat aan een oplossing die anderstalige werknemers ondersteunt bij het begrijpen en gebruiken van vakjargon op de werkvloer. Vooral binnen de bouwsector heeft correcte communicatie een directe invloed op veiligheid, efficiëntie en samenwerking.
-
-De combinatie van AI, visuele ondersteuning, vertaling en praktijkgerichte oefeningen biedt hiervoor veel potentieel. Tegelijk blijkt uit de interviews dat technologie alleen niet voldoende is. De grootste uitdaging is niet het ontwikkelen van de functionaliteiten, maar het creëren van een oplossing die werknemers effectief en langdurig willen gebruiken.
-
-Het uiteindelijke ontwerp moet daarom niet alleen focussen op taalondersteuning, maar ook op gebruiksgemak, motivatie, toegankelijkheid en een naadloze integratie in de dagelijkse werkcontext. Alleen op die manier kan de oplossing een blijvende impact hebben op communicatie, veiligheid en integratie op de werkvloer.
+Aan het einde van fase 1 leek er dus een nood te bestaan aan ondersteuning voor anderstalige bouwvakkers. Die conclusie steunde op experts en literatuur, niet op ervaringen van werfleiders of arbeiders zelf, en werd in het veldonderzoek **niet bevestigd** (zie deel 2).
 
 ---
 
+## Deel 2 – De pivot
 
-## Conclusies & Implicaties
+### 2.1 Veldonderzoek op werven
 
-### Belangrijkste inzichten
+**Doel.** De aanname toetsen dat taalbarrières op de bouwwerf een kritiek knelpunt vormen.
 
-- Vakjargon vormt een grotere uitdaging dan basis-Nederlands.
-- Contextueel leren werkt beter dan klassieke woordenlijsten.
-- Afbeeldingen, audio en praktijkvoorbeelden verhogen het begrip.
-- Bedrijfsspecifieke terminologie vereist maatwerk.
-- AI kan ondersteuning bieden bij vertaling, uitleg en oefengesprekken.
-- Bestaande oplossingen vullen elkaar aan maar bieden geen totaaloplossing. 
+**Aanpak.** Vier interviews op werven (projectleider Ever, verantwoordelijke Fluvius, verantwoordelijke Damast, een leverancier) en een kort gesprek met een ploeg wegenwerkers via een vertaalapp. Zie [Interview_Wervelijders](./Documenten_tablijn/Interview_Wervelijders.md) en het [gesprek met wegenwerkers](../reports%20and%20protocols/19.11_bouvakers_interview.md).
 
-### Ontwerpimplicaties
+**Resultaten.**
+- Geen van de bevraagde werfleiders ervaart taal als een noemenswaardig obstakel.
+- Ploegen zijn georganiseerd in taalgroepen, met een tweetalige ploegbaas als tussenpersoon.
+- Communicatie loopt via WhatsApp, foto's, korte berichten en een weekplanning, en er is weinig interesse in extra software.
+- Anderstalige werknemers krijgen vooraf opleidingen over veiligheid en vaktermen in hun eigen taal (Fluvius).
+- Het enige terugkerende probleem (leverancier) was het vinden van de juiste contactpersoon, niet taal zelf.
+- Wegenwerkers: weinig problemen binnen de ploeg, wel soms tussen ploeg en leidinggevenden met een andere taal; één persoon vertaalt. Een vertaaltoestel zagen zij niet als handig.
 
-Hieruit werden volgende design requirements afgeleid:
+**Inzichten.** De oorspronkelijke probleemstelling steunde grotendeels op aannames. Bestaande organisatorische oplossingen vangen de communicatie op. Beperking: we spraken vooral met leidinggevenden en hebben nog weinig zicht op hoe arbeiders het zelf ervaren.
 
-- Ondersteuning van bouwspecifiek vakjargon.
-- Gebruik van foto's, audio en visuele context.
-- Integratie van vertaling en uitleg.
-- Mogelijkheid tot AI-ondersteunde interactie.
-- Eenvoudig en snel gebruik op de werf.
-- Geen afleiding tijdens werkzaamheden.
-- Integratie binnen bestaande werkprocessen. 
+### 2.2 Pivot naar huishoudhulp
 
-### Status van het project
+Zie [Pivot](./Documenten_tablijn/Pivot.md) voor de volledige onderbouwing.
 
-De discoveryfase toont aan dat er een duidelijke nood bestaat aan ondersteuning voor anderstalige bouwvakarbeiders. Hoewel reeds veel inzichten verzameld zijn, loopt het onderzoek nog verder. Vooral de rol van AI, de technische haalbaarheid en de concrete implementatie van het concept worden in de volgende fases verder onderzocht. 
+| | Voor de pivot | Na de pivot |
+|:---|:---|:---|
+| Doelgroep | Anderstalige bouwvakkers | Anderstalige huishoudhulpen (dienstenchequesector) en hun klanten |
+| Probleem | Vakjargon begrijpen en leren | Directe communicatie tussen klant en poetshulp (instructies, producten, feedback) |
+| Context | Bouwwerf, met ploegbaas als tussenpersoon | Thuis bij de klant, één-op-één contact |
+| Wat blijft | Kern: een toegankelijke AI-taaltool voor fysieke werkomgevingen; inzichten over beeld, audio, herhaling, eenvoud en motivatie | |
 
 ---
+
+## Deel 3 – Discovery fase 2 (na de pivot, nog grotendeels uit te voeren)
+
+**Wat al gebeurd is.** Een interview met een teamleider thuiszorg (N=1, zie [Interview_Poetsbureau](./Documenten_tablijn/Interview_Poetsbureau.md)). Op basis daarvan is een eerste voorlopige herdefinitie opgesteld ([Redefining the Problem](./Documenten_tablijn/Redefining_the_Problem.md)).
+
+**Voorlopige inzichten uit dat interview.** Volgens de teamleider beheerst 80% van haar huishoudhulpen het Nederlands onvoldoende. Dat leidt tot misverstanden uit schaamte, schade door verkeerd productgebruik, weinig nuance bij feedback en een zware belasting voor taalvaardige collega's. Vertaalapps vragen te veel handelingen en gsm-gebruik tijdens werkuren is niet toegestaan.
+
+**Nog uit te voeren.**
+
+| Onderdeel | Status |
+|:---|:---|
+| Literatuuronderzoek (taalbarrières bij laaggeschoolde, fysieke arbeid, zorg en dienstencheques) | ⬜ nog niet uitgevoerd |
+| Benchmarkonderzoek voor de nieuwe context | ⬜ nog niet uitgevoerd |
+| Stakeholderanalyse (poetshulpen, klanten, bureaus, consulenten) | ⬜ nog niet uitgevoerd |
+| Persona's voor de nieuwe context | ⬜ nog niet uitgevoerd |
+| Interviews met poetshulpen en klanten | ⬜ nog niet uitgevoerd |
+
+**Openstaande vragen.**
+- Is het probleem even groot bij reguliere dienstencheques als in de thuiszorg?
+- Hoe ervaren poetshulpen en klanten de communicatie zelf?
+- Welke rol speelt leren (vakjargon) nog, naast vertalen?
+- Hoe verhoudt een app voor tekstuele ondersteuning zich tot het gsm-verbod tijdens werkuren?
 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)

@@ -215,4 +215,18 @@ Development Fase 1 is momenteel in opbouw en zal verder uitgebreid worden tijden
 
 </div>
 
+## Tijdlijn en activiteiten in tabelvorm
+
+| Periode | Fase | Doel | Activiteiten (N) | Status |
+|:---|:---|:---|:---|:---:|
+| Oktober 2026 | Discovery fase 1 | Probleem rond vakjargon bij anderstalige bouwvakkers verkennen | Vooronderzoek; literatuuronderzoek (N=2 bronnen); interviews recruiter (10/10), taalbegeleider lager onderwijs (11/10) en taalcoach volwassenenonderwijs (28/10) (N=3); benchmark (8 producten); stakeholderanalyse; persona's (N=2); interview AI-expert (N=1); eerste programma van eisen | ✅ |
+| Oktober – november 2026 | Definition fase 1 | Concept en aannames toetsen in het veld | Veldinterviews op werven (N=4) en kort gesprek met wegenwerkers (N=1, informeel); een eerste concept werd in gesprekken getoond. Prototyping wave 1 is niet gedocumenteerd | ✅ deels |
+| Eind november 2026 | **Pivot** | Richting herbekijken op basis van veldonderzoek | Analyse van de veldinterviews; keuze voor huishoudhulp (dienstenchequesector); plan van aanpak | ✅ (nieuwe richting nog te valideren) |
+| Eind november – december 2026 | Discovery fase 2 | Nieuwe probleemdefinitie onderbouwen | Voorlopige herdefinitie op basis van het eerste interview. Literatuur, benchmark, stakeholderanalyse en persona's nog uit te voeren | ⏳ |
+| Eind november – december 2026 | Definition fase 2 | Aannames en eerste concept toetsen in de nieuwe context | Interview poetsbureau (N=1, teamleider thuiszorg). Interview poetshulp en prototyping wave 2 nog uit te voeren | ⏳ |
+| Nog te plannen | Development fase 1 | Concept uitwerken | Nog te bepalen | ⬜ |
+
+*De exacte datum van het interview met het poetsbureau is niet gedocumenteerd. Prototypes en hun evolutie worden hier toegevoegd zodra ze bestaan.*
+
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
+
