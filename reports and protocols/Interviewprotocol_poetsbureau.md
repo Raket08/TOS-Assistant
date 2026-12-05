@@ -50,6 +50,7 @@
 
   * **Gevolgen:** Wat zijn de concrete gevolgen van miscommunicatie tussen hen beiden? *(Schade aan delicate materialen/oppervlakken, foutief gebruik van chemische poetsproducten/veiligheid, verkeerd begrepen verwachtingen, frustratie of stopzetting van de samenwerking?)*
 
+
   * **Oorzaken:** Wat maakt dat een boodschap tussen klant en poetshulp niet overkomt? *(Specifiek huishoudelijk vakjargon, tijdsdruk tijdens het poetsen, schaamte bij de poetshulp om te zeggen dat ze het niet begrijpt, verschil in culturele gewoontes?)*
 
 ### 2. Huidige Oplossingen & Behoeften (± 10 min)
@@ -105,3 +106,9 @@
 * **Laatste check:** Zijn er nog zaken rondom de communicatie of relatie tussen klant en anderstalige poetshulp die we niet besproken hebben, maar die volgens u cruciaal zijn?
 
 * **Vervolg:** Bedanking en polsen of we in een volgende fase enkele anderstalige poetshulpen (en eventueel klanten) mogen interviewen of een werkend prototype bij hen mogen testen.
+
+job treker 2.0
+
+verplicht op papier me 
+
+
