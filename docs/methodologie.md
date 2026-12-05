@@ -24,7 +24,6 @@ box-shadow:0 8px 20px rgba(0,0,0,.2);
 🔍 Discovery Fase 1
 </h3>
 
-<a href="Documenten_tablijn/Vooronderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Vooronderzoek</a>
 
 <a href="Documenten_tablijn/Define_the_probleem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Define the Problem</a>
 
