@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Interviewsamenvatting](Interview_taalkundige.md)
+
 # Interview taalkundige lagere school
 
 # Interviewsamenvatting – Taalbegeleider anderstalige nieuwkomers
@@ -509,3 +511,6 @@ De beste leeromgeving blijft een combinatie van:
 ### 6. Vakjargon moet ondersteunen, niet vervangen
 
 De tool werkt waarschijnlijk het best als aanvulling op onboarding, coaching en samenwerking op de werkvloer.
+
+
+[← Interviewsamenvatting](Interview_taalkundige.md)

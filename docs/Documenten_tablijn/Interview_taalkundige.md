@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#13-interviews-n3)
+
 # Samenvatting van de interviews
 
 Uit de drie interviews blijkt dat taal nog steeds een van de grootste drempels vormt voor anderstalige werknemers. Hoewel veel werknemers de nodige technische vaardigheden bezitten, ondervinden zij vaak problemen met het begrijpen van vakjargon, werkinstructies en veiligheidsinformatie. Dit zorgt niet alleen voor misverstanden op de werkvloer, maar kan ook leiden tot fouten, vertragingen en veiligheidsrisico's.
@@ -44,3 +46,8 @@ Een belangrijk aandachtspunt is motivatie. Uit de interviews blijkt bestaande ap
 - Leren moet in het werk geïntegreerd zijn en mag niet storen tijdens het werken.
 
 >**Lees het volledige interviewonderzoek (transcriptie verwerkt met AI):** [[Interview taalkundige lagere school]] en [[Interview Recruiter]] en [[Interview OCMW medewerker en voormalige taalcoach voor volwassenen onderwijs]]
+
+
+**Volledige interviews:** [Interview taalkundige lagere school](Interview%20taalkundige%20lagere%20school.md) · [Interview Recruiter](Interview%20Recruiter.md) · [Interview OCMW-medewerker en taalcoach](Interview%20OCMW%20medewerker%20en%20voormalige%20taalcoach%20voor%20volwassenen%20onderwijs.md)
+
+[← Literatuuronderzoek](Literatuuronderzoek.md) · [Benchmarkonderzoek →](Benchmarkonderzoek.md)

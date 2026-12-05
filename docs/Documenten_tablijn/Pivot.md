@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#22-pivot-naar-huishoudhulp)
+
 # Keerpunt in het Ontwerpproces (Pivot): Van Bouwsector naar Huishoudhulp
 
 ## 1. Aanleiding en Onderbouwing van de Pivot
@@ -30,3 +32,6 @@ Om te voorkomen dat we opnieuw vanuit ongetoetste aannames ontwerpen, wordt het 
 2. **Stakeholderanalyse & Persona's:** In kaart brengen van alle betrokken actoren (huishoudhulpen, klanten/gezinnen, dienstenchequebureaus en consulenten) en het uitwerken van representatieve persona's.
 3. **Herdefiniëring van Ontwerpcriteria:** Opstellen van een nieuw programma van eisen (PvE) dat specifiek is afgestemd op de huiselijke werkomgeving (bijv. esthetiek, hygiëne, privacy en gebruiksgemak).
 4. **Veldonderzoek & Gebruikerstests:** Afnemen van semigestructureerde interviews bij dienstenchequebureaus, huishoudhulpen en klanten om de nieuwe aannames te valideren, gevolgd door gerichte gebruikerstests met vernieuwde low-fidelity prototypes.
+
+
+[← Wegenwerkers 19.11](../../reports%20and%20protocols/19.11_bouvakers_interview.md) · [Redefining the Problem →](Redefining_the_Problem.md)

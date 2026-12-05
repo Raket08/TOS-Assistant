@@ -17,4 +17,6 @@ Link naar je volledige rapport voor meer informatie.
 ## Conclusies & implicaties
 Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
 
+**Documenten in deze fase:** [Prototyping Wave 1](Documenten_tablijn/Prototyping_Wave_1.md) · [Prototyping Wave 2](Documenten_tablijn/Prototyping_Wave_2.md) · [Interviewprotocol poetsbureau](../reports%20and%20protocols/Interviewprotocol_poetsbureau.md) · [Interview Poetsbureau](Documenten_tablijn/Interview_Poetsbureau.md) · [Interview Poetshulp](Documenten_tablijn/Interview_Poetshulp.md)
+
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   

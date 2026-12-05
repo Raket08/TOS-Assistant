@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#16-ai-onderzoek)
+
 # Interview - Orphée De Clercq
  
 ## Context
@@ -112,3 +114,6 @@ Zorg ervoor dat je een goede basis hebt voor het product waar je je AI in gaat s
 - [MaTIAS: Machine Translation to Inform Asylum Seekers](https://research.flw.ugent.be/en/projects/matias-machine-translation-inform-asylum-seekers)
 - [FLEMBENCH leaderboard (LT3)](https://flembench.lt3.ugent.be/leaderboard/)
  
+
+
+[← Persona's](Persona's.md) · [Prototyping Wave 1 →](Prototyping_Wave_1.md)

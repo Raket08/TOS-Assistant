@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#21-veldonderzoek-op-werven)
+
 
 ## Bronnen
 
@@ -68,3 +70,6 @@ Daarom is besloten om een pivot te maken binnen het project. In plaats van verde
 Deze conclusie was misschien niet het resultaat dat oorspronkelijk verwacht werd, maar ze was wel essentieel. Door de interviews werd voorkomen dat er verder ontworpen zou worden rond een probleem dat in de praktijk minder groot blijkt te zijn dan aanvankelijk gedacht.
 
 [← Methodologie](../methodologie.md)
+
+
+[← Prototyping Wave 1](Prototyping_Wave_1.md) · [Wegenwerkers 19.11 →](../../reports%20and%20protocols/19.11_bouvakers_interview.md)

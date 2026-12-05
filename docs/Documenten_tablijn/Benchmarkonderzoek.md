@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#14-benchmarkonderzoek)
+
 
  Uitgebreide Concurrentiematrix - Vakjargon 
 
@@ -265,3 +267,6 @@ FACT
 https://www.onlinehulp-apps.be/apps-overzicht/fact
 
 Taalstad Linguineo
+
+
+[← Interviewsamenvatting](Interview_taalkundige.md) · [Stakeholderanalyse →](Stakeholderanalyse.md)

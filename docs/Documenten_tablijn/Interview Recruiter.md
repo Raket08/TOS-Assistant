@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Interviewsamenvatting](Interview_taalkundige.md)
+
 # Interview Recruiter
 
 # Interviewsamenvatting – Recruiter
@@ -310,3 +312,6 @@ De grootste kansen voor het project liggen volgens dit interview in:
 # Belangrijkste conclusie
 
 > Veel werknemers beschikken over de juiste technische vaardigheden, maar worden beperkt door taalbarrières. Een eenvoudige, robuuste taaltool die vakjargon aanleert, communicatie ondersteunt en onboarding versnelt, kan zowel werknemers als bedrijven aanzienlijke voordelen opleveren.
+
+
+[← Interviewsamenvatting](Interview_taalkundige.md)

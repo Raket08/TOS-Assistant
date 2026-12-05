@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Definition](../definition.md)
+
 # Interviewanalyse: Leen (Teamleider Thuiszorg)
 
 ## Inleiding
@@ -95,3 +97,6 @@ Klanten zijn meestal thuis: ouderen willen een babbel, jongeren hebben daar geen
 * **App als basis;** een fysiek toestel voor ouderen nog te testen.
 * **Positionering:** communicatiehulp voor het kantoor en argument richting eisende klanten; taal leren is bijzaak.
 
+
+
+[← Interviewprotocol poetsbureau](../../reports%20and%20protocols/Interviewprotocol_poetsbureau.md) · [Interview Poetshulp →](Interview_Poetshulp.md)

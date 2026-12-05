@@ -228,5 +228,12 @@ Development Fase 1 is momenteel in opbouw en zal verder uitgebreid worden tijden
 
 *De exacte datum van het interview met het poetsbureau is niet gedocumenteerd. Prototypes en hun evolutie worden hier toegevoegd zodra ze bestaan.*
 
+**Aanvullende navigatie**
+
+- Sectiepagina's: [Discovery](discovery.md) · [Definition](definition.md) · [Design Requirements](design_requirements.md)
+- Veldonderzoek op werven: [Veldinterviews op werven](Documenten_tablijn/Interview_Wervelijders.md) · [Wegenwerkers 19.11](../reports%20and%20protocols/19.11_bouvakers_interview.md)
+- Volledige interviews uit fase 1: [Interview Recruiter](Documenten_tablijn/Interview%20Recruiter.md) · [Interview taalkundige lagere school](Documenten_tablijn/Interview%20taalkundige%20lagere%20school.md) · [Interview OCMW-medewerker en taalcoach](Documenten_tablijn/Interview%20OCMW%20medewerker%20en%20voormalige%20taalcoach%20voor%20volwassenen%20onderwijs.md)
+- Protocol: [Interviewprotocol poetsbureau](../reports%20and%20protocols/Interviewprotocol_poetsbureau.md)
+
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
 

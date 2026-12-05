@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Interviewsamenvatting](Interview_taalkundige.md)
+
 # Interview OCMW medewerker en voormalige taalcoach voor volwassenen onderwijs
 
 
@@ -280,3 +282,6 @@ Tegelijk toont het interview aan dat motivatie waarschijnlijk de grootste uitdag
 ## Kerninzicht
 
 **De grootste uitdaging van Project Vakjargon is niet het bouwen van de technologie, maar ervoor zorgen dat werknemers de tool effectief willen gebruiken.**
+
+
+[← Interviewsamenvatting](Interview_taalkundige.md)

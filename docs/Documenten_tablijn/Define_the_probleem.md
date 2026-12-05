@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#11-doelstellingen)
+
 Tijdens de discoveryfase werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector. Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch is dan het begrijpen van bouwspecifieke vaktermen.
 
 Daarom werd volgende onderzoeksvraag opgesteld:
@@ -27,3 +29,6 @@ Om deze onderzoeksvraag te beantwoorden werden volgende deelvragen opgesteld:
 | When     | Vooral bij de start van een opleiding of job (onboarding).<br><br>Telkens wanneer iemand nieuwe termen moet leren voor een project, machine of opdracht.<br><br>Tijdens praktijksituaties waar tijdsdruk en veiligheid een rol spelen.                                                                                                                                                                                                                                                                                                                                            |
 | Why      | Didactisch probleem: vakjargon wordt vaak passief aangeboden, terwijl het actief en contextueel aangeleerd moet worden.                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | How many | [In technische opleidingen bestaat 20–40%](https://www.cbs.nl/nl-nl/longread/statistische-trends/2024/technische-vakken-in-het-voortgezet-onderwijs-verschillen-tussen-jongens-en-meisjes-naar-opleiding-ouders/3-resultaten?utm_source=copilot.com) van de vakinhoud uit jargon of termen die niet in het dagelijks taalgebruik voorkomen (schatting op basis van didactische literatuur).<br><br>Werkgevers rapporteren dat onboarding vertraagt wanneer nieuwkomers jargon niet snel oppikken.<br><br>Docenten besteden veel tijd aan herhaling en verduidelijking van termen. |
+
+
+[← Vooronderzoek](Vooronderzoek.md) · [Literatuuronderzoek →](Literatuuronderzoek.md)

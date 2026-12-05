@@ -1,3 +1,5 @@
+[← Methodologie](../methodologie.md) · [Discovery](../discovery.md#12-literatuuronderzoek)
+
 
 ## Inleiding
 Voor dit Project is onderzocht hoe anderstalige werknemers nieuwe vaktermen leren op de werkvloer. Uit de literatuur blijkt dat leren het meest effectief is wanneer het gekoppeld wordt aan echte werkzaamheden, eenvoudige hulpmiddelen en directe toepassing in de praktijk.
@@ -119,3 +121,6 @@ De literatuur toont aan dat werknemers het beste leren wanneer taal direct gekop
 Schiepers, M., & Van Nuffel, H. (2017). *A Blended Approach to Second Language Learning at the Workplace: Also Suitable for LESLLA Learners?*
 
 De Grip, A., Belfi, B., Fouarge, D., Künn-Nelen, A., Peeters, T., & Poulissen, D. (2018). *Levenslang leren en competentieontwikkeling: Beleidsrapport*. Researchcentrum voor Onderwijs en Arbeidsmarkt (ROA).
+
+
+[← Define the Problem](Define_the_probleem.md) · [Interviewsamenvatting →](Interview_taalkundige.md)

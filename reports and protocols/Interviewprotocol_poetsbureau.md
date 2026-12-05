@@ -1,3 +1,5 @@
+[← Methodologie](../docs/methodologie.md) · [Definition](../docs/definition.md)
+
 # Interviewprotocol: Communicatie tussen Klant en Anderstalige Poetshulp
 
 ## Projectinformatie
@@ -112,3 +114,6 @@ job treker 2.0
 verplicht op papier me 
 
 
+
+
+[← Prototyping Wave 2](../docs/Documenten_tablijn/Prototyping_Wave_2.md) · [Interview Poetsbureau →](../docs/Documenten_tablijn/Interview_Poetsbureau.md)
