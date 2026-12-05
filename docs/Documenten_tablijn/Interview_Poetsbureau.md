@@ -95,8 +95,3 @@ Klanten zijn meestal thuis: ouderen willen een babbel, jongeren hebben daar geen
 * **App als basis;** een fysiek toestel voor ouderen nog te testen.
 * **Positionering:** communicatiehulp voor het kantoor en argument richting eisende klanten; taal leren is bijzaak.
 
-## Kanttekeningen
-* Beide interviews komen van de kant van het kantoor of de teamleiding; poetshulpen en klanten zijn nog niet gehoord.
-* Het concept werd halverwege voorgesteld, dus haar *"misschien wel"* is zwakkere validatie dan wat ze spontaan zei.
-* Cijfers en regels (80%, papieren planning, toegelaten taken) zijn schattingen en moeten gecontroleerd worden bij Dienstencheques Vlaanderen. Dialect en de noodknop zijn nog te valideren.
- 
