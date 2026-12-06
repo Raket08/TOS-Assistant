@@ -1,220 +1,37 @@
 ← [Terug naar hoofdpagina](../Main.md)
 
+# Onderzoeks- en Ontwikkelingstraject
 
+> 🔗 **[Open de interactieve tijdlijn (website)](https://raket08.github.io/TOS-Assistant/tijdlijn.html)** · [Vorige versie van deze pagina](methodologie_oud.md)
 
-<div style="max-width:1400px;margin:auto;font-family:Segoe UI,sans-serif;">
+| 🔍 **Discovery fase 1** | 📐 **Definition fase 1** | 🔄 **Pivot** | 🔍 **Discovery fase 2** | 📐 **Definition fase 2** | 🛠️ **Development fase 1** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Oktober 2026** | **Oktober – november 2026** | **Eind november 2026** | **Eind november – december 2026** | **Eind november – december 2026** | **Nog te plannen** |
+| ✅ Afgerond | ✅ Deels | ✅ Nieuwe richting nog te valideren | ⏳ Bezig | ⏳ Bezig | ⬜ Nog te starten |
+| Probleem rond vakjargon bij anderstalige bouwvakkers verkennen | Concept en aannames toetsen in het veld | Richting herbekijken op basis van veldonderzoek | Nieuwe probleemdefinitie onderbouwen | Aannames en eerste concept toetsen in de nieuwe context | Concept uitwerken |
+| [Define the Problem](Documenten_tablijn/Define_the_probleem.md)<br>[Literatuuronderzoek](Documenten_tablijn/Literatuuronderzoek.md)<br>[Interview Recruiter en Taalkundigen](Documenten_tablijn/Interview_taalkundige.md)<br>[Benchmarkonderzoek](Documenten_tablijn/Benchmarkonderzoek.md)<br>[Stakeholderanalyse](Documenten_tablijn/Stakeholderanalyse.md)<br>[Persona's](Documenten_tablijn/Persona's.md)<br>[Design requirements](design_requirements.md)<br>[Interview AI Expert](Documenten_tablijn/Interview_AI_Expert.md) | [Prototyping Wave 1](Documenten_tablijn/Prototyping_Wave_1.md) | [Pivot](Documenten_tablijn/Pivot.md)<br>*Nieuwe probleemdefinitie* | [Redefining the Problem](Documenten_tablijn/Redefining_the_Problem.md)<br>[Literatuuronderzoek](Documenten_tablijn/Literatuuronderzoek2.md)<br>[Benchmarkonderzoek](Documenten_tablijn/Benchmarkonderzoek2.md)<br>[Stakeholderanalyse](Documenten_tablijn/Stakeholderanalyse2.md)<br>[Personas + storyboard](Documenten_tablijn/Personas2%20%2B%20storyboard2.md) | [Prototyping Wave 2](Documenten_tablijn/Prototyping_Wave_2.md)<br>[Interview Poetsbureau](Documenten_tablijn/Interview_Poetsbureau.md)<br>[Interview Poetshulp](Documenten_tablijn/Interview_Poetshulp.md) | *Nog te bepalen* |
 
-<h1 style="text-align:center;">
-Onderzoeks- en Ontwikkelingstraject
-</h1>
+*Data zijn bij benadering: het gaat om de periodes waarin het werk ongeveer gebeurde.*
 
-<div style="display:flex;align-items:flex-start;gap:30px;overflow-x:auto;padding:20px 0;">
-
-<!-- DISCOVERY 1 -->
-<div style="
-background:linear-gradient(180deg,#6d28d9,#5b21b6);
-padding:18px;
-border-radius:16px;
-width:260px;
-flex-shrink:0;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<h3 style="color:white;text-align:center;margin-top:0;">
-🔍 Discovery Fase 1
-</h3>
-
-
-<a href="Documenten_tablijn/Define_the_probleem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Define the Problem</a>
-
-<a href="Documenten_tablijn/Literatuuronderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Literatuuronderzoek</a>
-
-<a href="Documenten_tablijn/Interview_taalkundige.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Interview Recruiter en Taalkundigen</a>
-
-<a href="Documenten_tablijn/Benchmarkonderzoek.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Benchmarkonderzoek</a>
-
-<a href="Documenten_tablijn/Stakeholderanalyse.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Stakeholderanalyse</a>
-
-<a href="Documenten_tablijn/Persona's.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Persona's</a>
-
-<a href="design_requirements.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">Design requirements</a>
-
-<a href="Documenten_tablijn/Interview_AI_Expert.md" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">Interview AI Expert</a>
-
-</div>
-
-<!-- PIJL -->
-<div style="font-size:40px;align-self:center;">
-➡️
-</div>
-
-<!-- DEFINITION 1 -->
-<div style="
-background:linear-gradient(180deg,#8b5cf6,#7c3aed);
-padding:18px;
-border-radius:16px;
-width:240px;
-flex-shrink:0;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<h3 style="color:white;text-align:center;margin-top:0;">
-📐 Definition Fase 1
-</h3>
-
-<a href="Documenten_tablijn/Prototyping_Wave_1.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
-Prototyping Wave 1
-</a>
-
-
-
-</div>
-
-<!-- PIJL -->
-<div style="font-size:40px;align-self:center;">
-➡️
-</div>
-
-<!-- PIVOT -->
-<div style="
-background:#e11d48;
-padding:25px;
-border-radius:20px;
-width:220px;
-flex-shrink:0;
-color:white;
-font-weight:bold;
-text-align:center;
-align-self:center;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<a href="Documenten_tablijn/Pivot.md" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
-Pivot
-</a>
-
-<hr>
-
-Nieuwe probleemdefinitie
-
-</div>
-
-<!-- PIJL -->
-<div style="font-size:40px;align-self:center;">
-➡️
-</div>
-
-<!-- DISCOVERY 2 -->
-<div style="
-background:linear-gradient(180deg,#6d28d9,#5b21b6);
-padding:18px;
-border-radius:16px;
-width:260px;
-flex-shrink:0;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<h3 style="color:white;text-align:center;margin-top:0;">
-🔍 Discovery Fase 2
-</h3>
-
-<a href="Documenten_tablijn/Redefining_the_Problem.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Redefining the Problem (doorlinken naar einde pivot)
-</a>
-
-<a href="Documenten_tablijn/Literatuuronderzoek2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Literatuuronderzoek
-</a>
-
-<a href="Documenten_tablijn/Benchmarkonderzoek2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Benchmarkonderzoek
-</a>
-
-<a href="Documenten_tablijn/Stakeholderanalyse2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Stakeholderanalyse
-</a>
-
-<a href="Documenten_tablijn/Personas2 + storyboard2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Persona & storyboard
-</a>
-
-
-</div>
-
-<!-- PIJL -->
-<div style="font-size:40px;align-self:center;">
-➡️
-</div>
-
-<!-- DEFINITION 2 -->
-<div style="
-background:linear-gradient(180deg,#8b5cf6,#7c3aed);
-padding:18px;
-border-radius:16px;
-width:240px;
-flex-shrink:0;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<h3 style="color:white;text-align:center;margin-top:0;">
-📐 Definition Fase 2
-</h3>
-
-<a href="Documenten_tablijn/Prototyping_Wave_2.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
-Prototyping Wave 2
-</a>
-
-<a href="Documenten_tablijn/Interview_Poetsbureau.md" style="display:block;background:white;padding:18px;border-radius:8px;margin-bottom:12px;text-decoration:none;color:black;text-align:center;">
-Interview Poetsbureau
-</a>
-
-<a href="Documenten_tablijn/Interview_Poetshulp.md" style="display:block;background:white;padding:18px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
-Interview Poetshulp
-</a>
-
-</div>
-
-<!-- PIJL -->
-<div style="font-size:40px;align-self:center;">
-➡️
-</div>
-
-<!-- DEVELOPMENT -->
-<div style="
-background:linear-gradient(180deg,#facc15,#eab308);
-padding:18px;
-border-radius:16px;
-width:260px;
-flex-shrink:0;
-box-shadow:0 8px 20px rgba(0,0,0,.2);
-">
-
-<h3 style="text-align:center;margin-top:0;">
-🛠️ Development Fase 1
-</h3>
-
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Nog te bepalen
-</a>
-
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Nog te bepalen
-</a>
-
-<a href="#" style="display:block;background:white;padding:12px;border-radius:8px;text-decoration:none;color:black;text-align:center;">
-➕ Nieuwe stap toevoegen
-</a>
-</div>
-
-</div>
-
-<p style="text-align:center;color:gray;margin-top:30px;">
-Development Fase 1 is momenteel in opbouw en zal verder uitgebreid worden tijdens het project.
-</p>
-
-</div>
+```mermaid
+gantt
+    title Tijdlijn (bij benadering)
+    dateFormat YYYY-MM-DD
+    axisFormat %d %b
+    section Discovery
+    Discovery fase 1 :done, d1, 2026-10-01, 2026-10-31
+    Discovery fase 2 :active, d2, 2026-11-27, 2026-12-20
+    section Definition
+    Definition fase 1 :done, f1, 2026-10-15, 2026-11-25
+    Definition fase 2 :active, f2, 2026-11-27, 2026-12-20
+    section Pivot
+    Pivot :milestone, crit, p1, 2026-11-26, 0d
+```
 
 ## Tijdlijn en activiteiten in tabelvorm
+
+<details>
+<summary>Uitklappen: periode, doel, activiteiten en status per fase</summary>
 
 | Periode | Fase | Doel | Activiteiten (N) | Status |
 |:---|:---|:---|:---|:---:|
@@ -224,6 +41,8 @@ Development Fase 1 is momenteel in opbouw en zal verder uitgebreid worden tijden
 | Eind november – december 2026 | Discovery fase 2 | Nieuwe probleemdefinitie onderbouwen | Voorlopige herdefinitie op basis van het eerste interview. Literatuur, benchmark, stakeholderanalyse en persona's nog uit te voeren | ⏳ |
 | Eind november – december 2026 | Definition fase 2 | Aannames en eerste concept toetsen in de nieuwe context | Interview poetsbureau (N=1, teamleider thuiszorg). Interview poetshulp en prototyping wave 2 nog uit te voeren | ⏳ |
 | Nog te plannen | Development fase 1 | Concept uitwerken | Nog te bepalen | ⬜ |
+
+</details>
 
 *De exacte datum van het interview met het poetsbureau is niet gedocumenteerd. Prototypes en hun evolutie worden hier toegevoegd zodra ze bestaan.*
 

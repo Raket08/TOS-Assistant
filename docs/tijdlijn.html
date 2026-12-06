@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tijdlijn · TOS-Assistant</title>
+<style>
+:root{--bg:#faf9fc;--fg:#1c1830;--mut:#6b6683;--card:#fff;--line:#e3dff0;--disc:#6d28d9;--disc2:#5b21b6;--def:#8b5cf6;--def2:#7c3aed;--pivot:#e11d48;--dev:#facc15;--devfg:#4a3b00;--lane:56px;--shadow:0 6px 18px rgba(60,30,120,.14)}
+@media (prefers-color-scheme:dark){:root{--bg:#14111f;--fg:#ece9f7;--mut:#a39ebd;--card:#1f1a30;--line:#352e4f;--shadow:0 6px 18px rgba(0,0,0,.4)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:28px max(16px,env(safe-area-inset-left)) 60px}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:14px}
+a{color:var(--def2)} @media (prefers-color-scheme:dark){a{color:#c4b5fd}}
+h1{margin:18px 0 4px;font-size:clamp(24px,4vw,34px);letter-spacing:-.01em}
+.sub{color:var(--mut);margin:0 0 22px;max-width:62ch}
+.tl{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 16px 18px;overflow-x:auto}
+.inner{min-width:760px}
+.axis{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:2px solid var(--line);margin-bottom:12px}
+.axis div{padding:2px 0 8px 8px;font-weight:600;font-size:13px;color:var(--mut);border-left:1px solid var(--line)}
+.axis div small{display:block;font-weight:400}
+.track{position:relative;height:calc(4*var(--lane));background:repeating-linear-gradient(90deg,transparent 0,transparent calc(25% - 1px),var(--line) calc(25% - 1px),var(--line) 25%)}
+.lane-l{position:absolute;left:4px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);pointer-events:none}
+.bar{position:absolute;height:42px;border:0;border-radius:10px;color:#fff;font:600 13px "Segoe UI",system-ui,sans-serif;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s,filter .15s;display:flex;align-items:center;justify-content:center;padding:0 8px;white-space:nowrap;overflow:hidden}
+.bar:hover,.bar:focus-visible{transform:translateY(-2px);filter:brightness(1.08);outline:2px solid var(--fg);outline-offset:2px}
+.bar.disc{background:linear-gradient(180deg,var(--disc),var(--disc2))}
+.bar.def{background:linear-gradient(180deg,var(--def),var(--def2))}
+.bar.dev{background:repeating-linear-gradient(45deg,#facc15,#facc15 8px,#fde68a 8px,#fde68a 16px);color:var(--devfg);border:2px dashed #b8930b}
+.bar.pivot{background:none;box-shadow:none;width:auto;overflow:visible;color:var(--fg);transform:translateX(-14px);gap:8px;padding:0}
+.bar.pivot:hover{transform:translate(-14px,-2px)}
+.dia{width:28px;height:28px;background:var(--pivot);transform:rotate(45deg);border-radius:4px;box-shadow:var(--shadow);flex:none}
+.now{position:absolute;top:-4px;bottom:0;width:0;border-left:2px dashed var(--pivot);z-index:2;pointer-events:none}
+.now span{position:absolute;top:-18px;left:-14px;font-size:11px;font-weight:700;color:var(--pivot)}
+.leg{display:flex;flex-wrap:wrap;gap:14px;margin:12px 0 0;font-size:12.5px;color:var(--mut)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ctrl{margin:26px 0 10px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.ctrl h2{margin:0;font-size:20px}
+.ctrl button{font:inherit;font-size:13px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--disc);border-radius:12px;margin:0 0 10px;box-shadow:var(--shadow)}
+.card.def{border-left-color:var(--def)} .card.pivot{border-left-color:var(--pivot)} .card.dev{border-left-color:#eab308}
+.card:target,.card.flash{outline:2px solid var(--def2)}
+summary{display:grid;grid-template-columns:auto 1fr auto;gap:2px 12px;align-items:center;padding:12px 16px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .ic{grid-row:span 2;font-size:22px}
+summary .tt{font-weight:700}
+summary .pr{color:var(--mut);font-size:13px;grid-column:2}
+summary .stt{grid-column:3;grid-row:1/3;font-size:12.5px;background:var(--bg);border:1px solid var(--line);padding:3px 10px;border-radius:99px;text-align:center}
+.body{padding:0 16px 14px 54px}
+dt{font-weight:600;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-top:8px}
+dd{margin:2px 0 0}
+.body h4{margin:14px 0 4px;font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.body ul{margin:0;padding-left:18px}
+.muted{color:var(--mut)}
+.foot{margin-top:22px;font-size:13px;color:var(--mut)}
+@media (max-width:640px){.body{padding-left:16px} summary{grid-template-columns:auto 1fr} summary .stt{grid-column:2;grid-row:auto;justify-self:start;margin-top:4px}}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+</style></head><body><div class="wrap">
+<div class="top"><a href="https://github.com/Raket08/TOS-Assistant">← Terug naar de repo</a><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/methodologie.md">Methodologie op GitHub</a></div>
+<h1>Onderzoeks- en Ontwikkelingstraject</h1>
+<p class="sub">De fases van het project met de periode waarin het werk ongeveer gebeurde. Klik op een balk om de fase met doel, activiteiten en documenten te openen.</p>
+<div class="tl"><div class="inner">
+<div class="axis"><div>Oktober<small>2026</small></div><div>November<small>2026</small></div><div>December<small>2026</small></div><div>Daarna<small>nog te plannen</small></div></div>
+<div class="track" id="track">
+<button class="bar disc" style="left:0.0%;width:25.0%;top:calc(0*var(--lane))" data-t="d1" title="Discovery fase 1 · Oktober 2026"><span class="lab">🔍 Discovery 1</span></button>
+<button class="bar def" style="left:11.25%;width:34.25%;top:calc(1*var(--lane))" data-t="f1" title="Definition fase 1 · Oktober – november 2026"><span class="lab">📐 Definition 1</span></button>
+<button class="bar pivot" style="left:47.5%;top:calc(2*var(--lane))" data-t="p" title="Pivot · Eind november 2026"><span class="dia"></span><span class="lab">Pivot</span></button>
+<button class="bar disc" style="left:49.25%;width:25.75%;top:calc(0*var(--lane))" data-t="d2" title="Discovery fase 2 · Eind november – december 2026"><span class="lab">🔍 Discovery 2</span></button>
+<button class="bar def" style="left:49.25%;width:25.75%;top:calc(1*var(--lane))" data-t="f2" title="Definition fase 2 · Eind november – december 2026"><span class="lab">📐 Definition 2</span></button>
+<button class="bar dev" style="left:75.0%;width:25.0%;top:calc(3*var(--lane))" data-t="dv" title="Development fase 1 · Nog te plannen"><span class="lab">🛠️ Development 1</span></button>
+<div class="now" id="now" hidden><span>nu</span></div></div>
+<div class="leg"><span><i style="background:var(--disc)"></i>Discovery</span><span><i style="background:var(--def)"></i>Definition</span><span><i style="background:var(--pivot)"></i>Pivot</span><span><i style="background:#facc15"></i>Development</span></div>
+</div></div>
+<div class="ctrl"><h2>Fases</h2><span><button id="open">Alles openen</button> <button id="close">Alles sluiten</button></span></div>
+<details class="card disc" id="d1">
+<summary><span class="ic">🔍</span><span class="tt">Discovery fase 1</span><span class="pr">Oktober 2026</span><span class="stt">✅ Afgerond</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Probleem rond vakjargon bij anderstalige bouwvakkers verkennen</dd><dt>Activiteiten</dt><dd>Vooronderzoek; literatuuronderzoek (N=2 bronnen); interviews recruiter (10/10), taalbegeleider lager onderwijs (11/10) en taalcoach volwassenenonderwijs (28/10) (N=3); benchmark (8 producten); stakeholderanalyse; persona&#x27;s (N=2); interview AI-expert (N=1); eerste programma van eisen</dd></dl>
+<h4>Documenten</h4><ul><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Define_the_probleem.md" target="_blank" rel="noopener">Define the Problem</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Literatuuronderzoek.md" target="_blank" rel="noopener">Literatuuronderzoek</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Interview_taalkundige.md" target="_blank" rel="noopener">Interview Recruiter en Taalkundigen</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Benchmarkonderzoek.md" target="_blank" rel="noopener">Benchmarkonderzoek</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Stakeholderanalyse.md" target="_blank" rel="noopener">Stakeholderanalyse</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Persona%27s.md" target="_blank" rel="noopener">Persona&#x27;s</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/design_requirements.md" target="_blank" rel="noopener">Design requirements</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Interview_AI_Expert.md" target="_blank" rel="noopener">Interview AI Expert</a></li></ul></div></details>
+<details class="card def" id="f1">
+<summary><span class="ic">📐</span><span class="tt">Definition fase 1</span><span class="pr">Oktober – november 2026</span><span class="stt">✅ Deels</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Concept en aannames toetsen in het veld</dd><dt>Activiteiten</dt><dd>Veldinterviews op werven (N=4) en kort gesprek met wegenwerkers (N=1, informeel); een eerste concept werd in gesprekken getoond. Prototyping wave 1 is niet gedocumenteerd</dd></dl>
+<h4>Documenten</h4><ul><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Prototyping_Wave_1.md" target="_blank" rel="noopener">Prototyping Wave 1</a></li></ul></div></details>
+<details class="card pivot" id="p">
+<summary><span class="ic">🔄</span><span class="tt">Pivot</span><span class="pr">Eind november 2026</span><span class="stt">✅ Nieuwe richting nog te valideren</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Richting herbekijken op basis van veldonderzoek</dd><dt>Activiteiten</dt><dd>Analyse van de veldinterviews; keuze voor huishoudhulp (dienstenchequesector); plan van aanpak</dd></dl>
+<h4>Documenten</h4><ul><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Pivot.md" target="_blank" rel="noopener">Pivot</a></li></ul></div></details>
+<details class="card disc" id="d2">
+<summary><span class="ic">🔍</span><span class="tt">Discovery fase 2</span><span class="pr">Eind november – december 2026</span><span class="stt">⏳ Bezig</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Nieuwe probleemdefinitie onderbouwen</dd><dt>Activiteiten</dt><dd>Voorlopige herdefinitie op basis van het eerste interview. Literatuur, benchmark, stakeholderanalyse en persona&#x27;s nog uit te voeren</dd></dl>
+<h4>Documenten</h4><ul><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Redefining_the_Problem.md" target="_blank" rel="noopener">Redefining the Problem</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Literatuuronderzoek2.md" target="_blank" rel="noopener">Literatuuronderzoek</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Benchmarkonderzoek2.md" target="_blank" rel="noopener">Benchmarkonderzoek</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Stakeholderanalyse2.md" target="_blank" rel="noopener">Stakeholderanalyse</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Personas2%20%2B%20storyboard2.md" target="_blank" rel="noopener">Personas + storyboard</a></li></ul></div></details>
+<details class="card def" id="f2">
+<summary><span class="ic">📐</span><span class="tt">Definition fase 2</span><span class="pr">Eind november – december 2026</span><span class="stt">⏳ Bezig</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Aannames en eerste concept toetsen in de nieuwe context</dd><dt>Activiteiten</dt><dd>Interview poetsbureau (N=1, teamleider thuiszorg). Interview poetshulp en prototyping wave 2 nog uit te voeren</dd></dl>
+<h4>Documenten</h4><ul><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Prototyping_Wave_2.md" target="_blank" rel="noopener">Prototyping Wave 2</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Interview_Poetsbureau.md" target="_blank" rel="noopener">Interview Poetsbureau</a></li><li><a href="https://github.com/Raket08/TOS-Assistant/blob/main/docs/Documenten_tablijn/Interview_Poetshulp.md" target="_blank" rel="noopener">Interview Poetshulp</a></li></ul></div></details>
+<details class="card dev" id="dv">
+<summary><span class="ic">🛠️</span><span class="tt">Development fase 1</span><span class="pr">Nog te plannen</span><span class="stt">⬜ Nog te starten</span></summary>
+<div class="body"><dl><dt>Doel</dt><dd>Concept uitwerken</dd><dt>Activiteiten</dt><dd>Nog te bepalen</dd></dl>
+<h4>Documenten</h4><ul><li class="muted">Nog te bepalen</li></ul></div></details>
+
+<p class="foot">De periodes zijn bij benadering. De documenten openen op GitHub.</p>
+</div>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('details.card'));
+function openCard(id){var c=document.getElementById(id);if(!c)return;c.open=true;c.classList.add('flash');c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'});setTimeout(function(){c.classList.remove('flash')},1400)}
+[].forEach.call(document.querySelectorAll('.bar'),function(b){b.addEventListener('click',function(){openCard(b.getAttribute('data-t'))})});
+document.getElementById('open').onclick=function(){cards.forEach(function(c){c.open=true})};
+document.getElementById('close').onclick=function(){cards.forEach(function(c){c.open=false})};
+try{var s=new Date(2026,9,1),e=new Date(2027,0,1),t=new Date();var f=(t-s)/(e-s);var n=document.getElementById('now');if(f>=0&&f<=1){n.style.left=(f*75)+'%';n.hidden=false}}catch(x){}
+})();
+</script></body></html>
