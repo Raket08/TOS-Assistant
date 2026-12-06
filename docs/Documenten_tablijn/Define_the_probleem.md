@@ -31,4 +31,4 @@ Om deze onderzoeksvraag te beantwoorden werden volgende deelvragen opgesteld:
 | How many | [In technische opleidingen bestaat 20–40%](https://www.cbs.nl/nl-nl/longread/statistische-trends/2024/technische-vakken-in-het-voortgezet-onderwijs-verschillen-tussen-jongens-en-meisjes-naar-opleiding-ouders/3-resultaten?utm_source=copilot.com) van de vakinhoud uit jargon of termen die niet in het dagelijks taalgebruik voorkomen (schatting op basis van didactische literatuur).<br><br>Werkgevers rapporteren dat onboarding vertraagt wanneer nieuwkomers jargon niet snel oppikken.<br><br>Docenten besteden veel tijd aan herhaling en verduidelijking van termen. |
 
 
-[← Vooronderzoek](Vooronderzoek.md) · [Literatuuronderzoek →](Literatuuronderzoek.md)
+[← Discovery](../discovery.md) · [Literatuuronderzoek →](Literatuuronderzoek.md)

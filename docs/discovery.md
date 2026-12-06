@@ -10,7 +10,7 @@
 
 ### 1.1 Doelstellingen
 
-Tijdens Discovery fase 1 werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector. Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch lijkt dan het begrijpen van bouwspecifieke vaktermen ([Vooronderzoek](./Documenten_tablijn/Vooronderzoek.md), [Define the Problem](./Documenten_tablijn/Define_the_probleem.md)).
+Tijdens Discovery fase 1 werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector.Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch lijkt dan het begrijpen van bouwspecifieke vaktermen ([Define the Problem](./Documenten_tablijn/Define_the_probleem.md)).
 
 Daarom werd volgende onderzoeksvraag opgesteld:
 
@@ -124,15 +124,15 @@ Samenvatting van de drie interviews: [Interview_taalkundige](./Documenten_tablij
 | **Focus** | **Product · score** | **Sterk in** | **Belangrijkste beperking voor dit project** |
 |---|---|---|---|
 | Werkvloerleren | **Lingio · 6,6/10** | Meertalige microlearning met AI | Geen eigen fysiek toestel |
-| Werkvloerleren | **Axonify · 4,7/10** | Korte dagelijkse trainingen en opvolging | Geen specifieke vertaalfunctie of toestel |
-| Werkvloerleren | **Poka · 6,5/10** | Werkinstructies en kennisdeling in productie | Gericht op handelingen, niet op taalontwikkeling |
+| Werkvloerleren | **Axonify · 4,3/10** | Korte dagelijkse trainingen en opvolging | Geen specifieke vertaalfunctie of toestel |
+| Werkvloerleren | **Poka · 4,8/10** | Werkinstructies en kennisdeling in productie | Gericht op handelingen, niet op taalontwikkeling |
 | Taal & coaching | **Speexx · 6,3/10** | Taaltraining, AI-gesprekken en coaching | Niet specifiek gericht op bedrijfsvakjargon |
 | Taal & coaching | **Sana Learn · 4,3/10** | AI-tutor en bedrijfsspecifieke kennis | Geen draagbaar toestel |
-| Vertaaltoestellen | **Pocketalk · 6,0/10** | Zelfstandig toestel voor realtime vertaling | Geen actieve training in vakjargon |
+| Vertaaltoestellen | **Pocketalk · 5,5/10** | Zelfstandig toestel voor realtime vertaling | Geen actieve training in vakjargon |
 | Vertaaltoestellen | **Vasco Translator V4 · 6,5/10** | Spraak-, tekst- en fotovertaling | Geen oefeningen of AI-coaching |
 | Vertaaltoestellen | **Timekettle W4 · 6,4/10** | Handsfree gespreksvertaling via oordoppen | Geen actieve training in bedrijfstaal |
 
-> ⚠️ **Let op:** bij een controle van de volledige benchmark komen de totaalscores van Axonify, Poka en Pocketalk niet overeen met de som van hun deelscores. Zie de opmerking in het [volledige benchmarkdocument](./Documenten_tablijn/Benchmarkonderzoek.md). De scores moeten nog nagekeken worden.
+> De totaalscores van Axonify, Poka en Pocketalk zijn herberekend als de som van hun deelscores (gecontroleerd op 6 december 2026). Zie het [volledige benchmarkdocument](./Documenten_tablijn/Benchmarkonderzoek.md).
 
 **Inzichten.** Producten richten zich meestal op één gebied: taaltraining, werkvloerleren, AI-coaching of vertalen. Geen van de onderzochte producten combineert vakjargon leren, een AI-coach, een vertaalfunctie, een fysiek draagbaar toestel, oefeningen op de werkvloer en bedrijfsspecifieke woordenlijsten.
 
@@ -222,21 +222,22 @@ Zie [Pivot](./Documenten_tablijn/Pivot.md) voor de volledige onderbouwing.
 
 ---
 
-## Deel 3 – Discovery fase 2 (na de pivot, nog grotendeels uit te voeren)
+## Deel 3 – Discovery fase 2 (na de pivot, deels uitgevoerd)
 
-**Wat al gebeurd is.** Een interview met een teamleider thuiszorg (N=1, zie [Interview_Poetsbureau](./Documenten_tablijn/Interview_Poetsbureau.md)). Op basis daarvan is een eerste voorlopige herdefinitie opgesteld ([Redefining the Problem](./Documenten_tablijn/Redefining_the_Problem.md)).
+**Wat al gebeurd is.** Twee interviews met poetsbureaus: een teamleider thuiszorg (Leen) en een kantoormedewerker van The Housekeepers (N=2, beide vanuit de bureaukant, zie [Interview_Poetsbureau](./Documenten_tablijn/Interview_Poetsbureau.md)). Daarnaast zijn er een [Literatuuronderzoek 2](./Documenten_tablijn/Literatuuronderzoek2.md) en een [persona met storyboard](./Documenten_tablijn/Personas2%20%2B%20storyboard2.md). Op basis daarvan is een eerste voorlopige herdefinitie opgesteld ([Redefining the Problem](./Documenten_tablijn/Redefining_the_Problem.md)).
 
-**Voorlopige inzichten uit dat interview.** Volgens de teamleider beheerst 80% van haar huishoudhulpen het Nederlands onvoldoende. Dat leidt tot misverstanden uit schaamte, schade door verkeerd productgebruik, weinig nuance bij feedback en een zware belasting voor taalvaardige collega's. Vertaalapps vragen te veel handelingen en gsm-gebruik tijdens werkuren is niet toegestaan.
+**Voorlopige inzichten uit het eerste interview (Leen).** Volgens de teamleider beheerst naar schatting 80% van haar huishoudhulpen het Nederlands onvoldoende (schatting van één persoon, nog niet geverifieerd). Dat leidt tot misverstanden uit schaamte, schade door verkeerd productgebruik, weinig nuance bij feedback en een zware belasting voor taalvaardige collega's. Vertaalapps vragen te veel handelingen en gsm-gebruik tijdens werkuren is niet toegestaan.
 
-**Nog uit te voeren.**
+**Stand van zaken.**
 
 | Onderdeel | Status |
 |:---|:---|
-| Literatuuronderzoek (taalbarrières bij laaggeschoolde, fysieke arbeid, zorg en dienstencheques) | ⬜ nog niet uitgevoerd |
-| Benchmarkonderzoek voor de nieuwe context | ⬜ nog niet uitgevoerd |
-| Stakeholderanalyse (poetshulpen, klanten, bureaus, consulenten) | ⬜ nog niet uitgevoerd |
-| Persona's voor de nieuwe context | ⬜ nog niet uitgevoerd |
-| Interviews met poetshulpen en klanten | ⬜ nog niet uitgevoerd |
+| Literatuuronderzoek (taalbarrières bij laaggeschoolde, fysieke arbeid, zorg en dienstencheques) | ✅ uitgevoerd ([Literatuuronderzoek 2](./Documenten_tablijn/Literatuuronderzoek2.md)) |
+| Benchmarkonderzoek voor de nieuwe context | ⏳ gestart ([Benchmarkonderzoek 2](./Documenten_tablijn/Benchmarkonderzoek2.md), nog bijna leeg) |
+| Stakeholderanalyse (poetshulpen, klanten, bureaus, consulenten) | ⏳ gestart ([Stakeholderanalyse 2](./Documenten_tablijn/Stakeholderanalyse2.md), nog bijna leeg) |
+| Persona's voor de nieuwe context | ✅ eerste persona + storyboard ([Persona + storyboard](./Documenten_tablijn/Personas2%20%2B%20storyboard2.md)) |
+| Interviews met poetsbureaus | ✅ 2 afgenomen (zie hierboven) |
+| Interviews met poetshulpen en klanten | ⬜ nog niet uitgevoerd ([protocol poetshulp](../reports%20and%20protocols/Interiewprotocol_poetshulp.md) staat klaar) |
 
 **Openstaande vragen.**
 - Is het probleem even groot bij reguliere dienstencheques als in de thuiszorg?
