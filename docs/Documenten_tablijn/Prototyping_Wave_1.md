@@ -1,7 +1,5 @@
 [← Methodologie](../methodologie.md) · [Definition](../definition.md)
 
-[← Interview AI-expert](Interview_AI_Expert.md) · [Veldinterviews op werven →](Interview_Wervelijders.md)
-
 # Prototyping Wave 1: Vormverkenning, Ergonomie en Taakverdeling
 
 ## 1. Methodiek & Doelstelling van Wave 1
@@ -102,3 +100,6 @@ Op basis van de observaties en feedback uit de praktijktests worden hier de defi
 * **Definitieve vormtaal & schaal:** *[Nader te bepalen op basis van testresultaten]*
 * **Knopmapping & interactie (1x klikken / 2x klikken / ingedrukt houden):** *[Nader te bepalen op basis van testresultaten]*
 * **Taakverdeling Hardware vs. Smartphone-app:** *[Nader te bepalen op basis van testresultaten]*
+
+
+[← Interview AI-expert](Interview_AI_Expert.md) · [Veldinterviews op werven →](Interview_Wervelijders.md)
