@@ -134,8 +134,8 @@ Benchmarkonderzoek
 Stakeholderanalyse
 </a>
 
-<a href="Documenten_tablijn/Personas2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
-Personas
+<a href="Documenten_tablijn/Personas2 + storyboard2.md" style="display:block;background:white;padding:12px;border-radius:8px;margin-bottom:10px;text-decoration:none;color:black;text-align:center;">
+Persona & storyboard
 </a>
 
 
