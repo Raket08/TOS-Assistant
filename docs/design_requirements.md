@@ -1,7 +1,6 @@
 [← Terug naar hoofdpagina](../Main.md)
 
-<br><br>
-
+> ⬜⬜⬜⬜ **AI-gebruik · niveau 0 – Geen AI** · [Uitleg](ai.md)
 # Overzicht Programma van Eisen en Wensen
 
 > ❌ niet voldaan || ⚠️ gedeeltelijk voldaan || ✅ voldaan ||

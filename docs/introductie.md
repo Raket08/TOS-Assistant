@@ -1,5 +1,5 @@
 [← Terug naar hoofdpagina](../Main.md)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 # Introductie
 
 ## Wat is het probleem?
