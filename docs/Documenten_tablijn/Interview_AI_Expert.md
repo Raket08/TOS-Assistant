@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#16-ai-onderzoek)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 # Interview - Orphée De Clercq
  
 ## Context

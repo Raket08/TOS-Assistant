@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#21-veldonderzoek-op-werven)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 
 ## Bronnen
 
@@ -9,7 +9,10 @@
 - [Werkenveiligheid - Universele taal moet veiligheid bouw vergroten](https://www.werkenveiligheid.nl/preventie/de-praktijk/universele-taal-moet-veiligheid-bouw-vergroten)
 
 ___
-![[Kaart interviews 3.png]]
+<p align="center">
+  <img src="../../img/Kaart interviews.png" width="100%">
+</p>
+
 Op de afbeelding hieronder zijn de verschillende bezochte interviewlocaties weergegeven. Tijdens deze interviewfase werd geprobeerd om zowel met werfleiders, ploegverantwoordelijken als andere betrokkenen op de werf te spreken. Niet op elke locatie was een interview mogelijk, omdat werknemers vaak bezig waren met werkzaamheden of er geen geschikte contactpersoon aanwezig was.
 
 Uiteindelijk werden vier relevante interviews afgenomen. Deze gesprekken vonden plaats met Gian Lions, een verantwoordelijke op een werf van Fluvius, een projectleider op de werf van Ever en een leverancier op een werf nabij het ziekenhuis. Tijdens deze interviews werd onderzocht hoe communicatie tussen anderstalige werknemers, ploegbazen en werfleiding verloopt, welke problemen daarbij voorkomen en hoe deze vandaag worden opgelost.

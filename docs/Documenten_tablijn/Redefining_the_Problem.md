@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#deel-3--discovery-fase-2-na-de-pivot-nog-grotendeels-uit-te-voeren)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 # Redefining the Problem
 
 ## Waarom we veranderen

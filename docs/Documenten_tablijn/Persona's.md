@@ -1,4 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#15-stakeholderanalyse-en-personas)
+> 🟧🟧🟧⬜ **AI-gebruik · niveau 3 – Gedeeltelijk AI-geschreven** · Tools: Figma AI  · [Uitleg](ai.md)
 
 De persona's zijn opgesteld op basis van de onderzoeksresultaten en vertegenwoordigen de belangrijkste gebruikersgroepen. Ze helpen om ontwerpkeuzes af te stemmen op de behoeften van zowel werknemers als werkgevers. Tijdens het verdere project worden de persona's gebruikt als leidraad om het concept gebruiksvriendelijk, relevant en praktijkgericht te houden.
 

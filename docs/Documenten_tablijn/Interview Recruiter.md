@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Interviewsamenvatting](Interview_taalkundige.md)
-
+> 🟥🟥🟥🟥 **AI-gebruik · niveau 4 – Grotendeels AI-geschreven** · Tools: Copilot · [Uitleg](ai.md)
 # Interview Recruiter
 
 # Interviewsamenvatting – Recruiter

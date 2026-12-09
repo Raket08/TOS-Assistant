@@ -1,5 +1,5 @@
 [← Terug naar hoofdpagina](../Main.md)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 # Discovery
 
 > Dit hoofdstuk beschrijft het onderzoek tot nu toe: **Discovery fase 1** (oorspronkelijke richting: anderstalige bouwvakkers en vakjargon), **de pivot** en de huidige stand van **Discovery fase 2** (nieuwe richting: huishoudhulp). Informatie uit fase 1 komt van vóór de pivot en is daarom ook voorlopig en deels achterhaald.
