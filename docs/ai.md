@@ -3,7 +3,7 @@
 # Noot inzake het gebruik van AI
 [← Terug naar hoofdpagina](../Main.md)
 
-> 🟧🟧🟧⬜ **AI-gebruik · niveau 3 – Gedeeltelijk AI-geschreven** · Tools: Claude · Microsoft Copilot · [Uitleg](ai.md)
+> 🟨🟨⬜⬜ **AI-gebruik · niveau 2 – AI-ondersteund** · Tools: Claude · [Uitleg](ai.md)
 
 # Noot inzake het gebruik van AI
 
