@@ -6,16 +6,16 @@
 
 * Literatuuronderzoek (N=x)
   * [Protocol](url)
-  * [Rapport](url)
+  * [Rapport](Documenten_tablijn/Literatuuronderzoek2.md)
     
 * Interviews (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+  * [Protocol](../reports%20and%20protocols/19.11_bouvakers_interview.md)
+  * [Rapport](Documenten_tablijn/Interview_Poetsbureau.md)
     
 ## Definition
 
 * User testing wave 1 (N=x)
-  * [Protocol](url)
+  * [Protocol](../reports%20and%20protocols/Interviewprotocol_poetshulp_wave1.md)
   * [Rapport](url)
     
 * User testing wave 2 (N=x)
