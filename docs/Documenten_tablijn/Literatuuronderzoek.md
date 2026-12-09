@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#12-literatuuronderzoek)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 
 ## Inleiding
 Voor dit Project is onderzocht hoe anderstalige werknemers nieuwe vaktermen leren op de werkvloer. Uit de literatuur blijkt dat leren het meest effectief is wanneer het gekoppeld wordt aan echte werkzaamheden, eenvoudige hulpmiddelen en directe toepassing in de praktijk.

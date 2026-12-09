@@ -1,5 +1,5 @@
 ← [Terug naar hoofdpagina](../Main.md)
-
+> 🟥🟥🟥🟥 **AI-gebruik · niveau 4 – Grotendeels AI-geschreven** · Tools: Claude · [Uitleg](ai.md)
 # Onderzoeks- en Ontwikkelingstraject
 
 > 🔗 **[Open de interactieve tijdlijn (website)](https://raket08.github.io/TOS-Assistant/tijdlijn.html)**

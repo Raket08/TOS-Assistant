@@ -1,7 +1,7 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#14-benchmarkonderzoek)
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 
 
- Uitgebreide Concurrentiematrix - Vakjargon 
 
 ## Beoordelingscriteria
 

@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#11-doelstellingen)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 Tijdens de discoveryfase werd onderzocht welke problemen anderstalige werknemers ervaren bij het werken in de bouwsector. Uit het vooronderzoek bleek dat algemene kennis van het Nederlands vaak minder problematisch is dan het begrijpen van bouwspecifieke vaktermen.
 
 Daarom werd volgende onderzoeksvraag opgesteld:

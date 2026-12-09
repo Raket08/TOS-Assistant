@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Definition](../definition.md)
-
+> 🟨🟨⬜⬜ **AI-gebruik · niveau 2 – AI-ondersteund** · Tools: Claude · [Uitleg](ai.md)
 # Interviewanalyse: Leen (Teamleider Thuiszorg)
 
 ## Inleiding

@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#13-interviews-n3)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Microsoft Copilot · [Uitleg](ai.md)
 # Samenvatting van de interviews
 
 Uit de drie interviews blijkt dat taal nog steeds een van de grootste drempels vormt voor anderstalige werknemers. Hoewel veel werknemers de nodige technische vaardigheden bezitten, ondervinden zij vaak problemen met het begrijpen van vakjargon, werkinstructies en veiligheidsinformatie. Dit zorgt niet alleen voor misverstanden op de werkvloer, maar kan ook leiden tot fouten, vertragingen en veiligheidsrisico's.
