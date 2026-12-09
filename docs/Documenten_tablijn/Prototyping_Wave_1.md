@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Definition](../definition.md)
-
+> 🟨🟨⬜⬜ **AI-gebruik · niveau 2 – AI-ondersteund** · Tools: Gemini · [Uitleg](ai.md)
 # Prototyping Wave 1: Vormverkenning, Ergonomie en Taakverdeling
 
 ## 1. Methodiek & Doelstelling van Wave 1

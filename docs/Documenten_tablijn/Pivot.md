@@ -1,5 +1,5 @@
 [← Methodologie](../methodologie.md) · [Discovery](../discovery.md#22-pivot-naar-huishoudhulp)
-
+> 🟩⬜⬜⬜ **AI-gebruik · niveau 1 – Nagelezen** · Tools: Gimini · [Uitleg](ai.md)
 # Keerpunt in het Ontwerpproces (Pivot): Van Bouwsector naar Huishoudhulp
 
 ## 1. Aanleiding en Onderbouwing van de Pivot
